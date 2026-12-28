@@ -1,4 +1,5 @@
 import { GisLayerItem } from './types';
+import { assetUrl } from '../assetUrl';
 
 export const INITIAL_GIS_LAYERS: GisLayerItem[] = [
   {
@@ -21,7 +22,7 @@ export const INITIAL_GIS_LAYERS: GisLayerItem[] = [
     name: '2. Moon Terrain — LOLA DEM',
     category: 'ELEVATION',
     provider: 'LOLA Science Team',
-    urlTemplate: '/data/terrain_dem_384.json',
+    urlTemplate: assetUrl('data/terrain_dem_384.json'),
     format: 'Mesh 3D',
     crs: 'Lunar South Polar Stereographic (Moon R=1,737.4 km)',
     resolution: '5 m/pixel (Site 04 local patch) / 20m wide',
@@ -36,7 +37,7 @@ export const INITIAL_GIS_LAYERS: GisLayerItem[] = [
     name: '3. High-Resolution Imagery — LROC NAC',
     category: 'IMAGERY',
     provider: 'LROC Team',
-    urlTemplate: '/data/lroc_surface.jpg',
+    urlTemplate: assetUrl('data/lroc_surface.jpg'),
     format: 'GeoTIFF Tile',
     crs: 'Lunar South Polar Stereographic',
     resolution: '0.5 m/pixel',
@@ -51,7 +52,7 @@ export const INITIAL_GIS_LAYERS: GisLayerItem[] = [
     name: '4. Landing Site Markers — Các điểm hạ cánh',
     category: 'VECTOR',
     provider: 'Derived Backend',
-    urlTemplate: '/data/candidates.json',
+    urlTemplate: assetUrl('data/candidates.json'),
     format: 'Vector GeoJSON',
     crs: 'Planetocentric Lunar (East Longitude Positive)',
     resolution: 'Tọa độ vi mô',
@@ -66,7 +67,7 @@ export const INITIAL_GIS_LAYERS: GisLayerItem[] = [
     name: '5. Slope Heatmap — Bản đồ độ dốc',
     category: 'ANALYSIS',
     provider: 'Derived Backend',
-    urlTemplate: '/data/elevation_colormap.jpg',
+    urlTemplate: assetUrl('data/elevation_colormap.jpg'),
     format: 'GeoTIFF Tile',
     crs: 'Lunar South Polar Stereographic',
     resolution: '5 m/pixel',

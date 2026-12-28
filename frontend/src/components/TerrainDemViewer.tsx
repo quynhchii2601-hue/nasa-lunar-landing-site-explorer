@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
 import { fetchTerrainDem } from '../services/dataService';
+import { assetUrl } from '../services/assetUrl';
 
 export const TerrainDemViewer: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -56,9 +57,9 @@ export const TerrainDemViewer: React.FC = () => {
   const textures = useMemo(() => {
     const loader = new THREE.TextureLoader();
     return {
-      lroc: loader.load('/data/lroc_surface.jpg'),
-      elevation: loader.load('/data/elevation_colormap.jpg'),
-      normal: loader.load('/data/lunar_normal_map.png'),
+      lroc: loader.load(assetUrl('data/lroc_surface.jpg')),
+      elevation: loader.load(assetUrl('data/elevation_colormap.jpg')),
+      normal: loader.load(assetUrl('data/lunar_normal_map.png')),
     };
   }, []);
 

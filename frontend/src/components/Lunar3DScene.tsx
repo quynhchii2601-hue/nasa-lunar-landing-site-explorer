@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { RotateCcw, Maximize2, Compass, Eye, Mountain, Video, Layers, ChevronDown, Sparkles } from 'lucide-react';
 import { CandidateSite, EphemerisEntry, TerrainDemData, CameraPreset } from '../types';
+import { assetUrl } from '../services/assetUrl';
 
 interface Lunar3DSceneProps {
   terrainData: TerrainDemData | null;
@@ -239,7 +240,7 @@ export const Lunar3DScene: React.FC<Lunar3DSceneProps> = ({
     const texLoader = new THREE.TextureLoader();
 
     // 1. Normal Map from LOLA DEM 5m
-    texLoader.load('/data/lunar_normal_map.png', (tex) => {
+    texLoader.load(assetUrl('data/lunar_normal_map.png'), (tex) => {
       tex.wrapS = THREE.ClampToEdgeWrapping;
       tex.wrapT = THREE.ClampToEdgeWrapping;
       textures.current.normal = tex;
@@ -252,7 +253,7 @@ export const Lunar3DScene: React.FC<Lunar3DSceneProps> = ({
     });
 
     // 2. NASA LROC Lunar Realistic Texture (Default)
-    texLoader.load('/data/lroc_surface.jpg', (tex) => {
+    texLoader.load(assetUrl('data/lroc_surface.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = THREE.ClampToEdgeWrapping;
       tex.wrapT = THREE.ClampToEdgeWrapping;
@@ -265,7 +266,7 @@ export const Lunar3DScene: React.FC<Lunar3DSceneProps> = ({
     });
 
     // 3. Elevation Heatmap Texture
-    texLoader.load('/data/elevation_colormap.jpg', (tex) => {
+    texLoader.load(assetUrl('data/elevation_colormap.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = THREE.ClampToEdgeWrapping;
       tex.wrapT = THREE.ClampToEdgeWrapping;

@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { RotateCcw, Maximize2, Compass, Eye, Mountain, Video, Layers, ChevronRight, Globe, ArrowUpRight } from 'lucide-react';
 import { CandidateSite, EphemerisEntry } from '../types';
+import { assetUrl } from '../services/assetUrl';
 
 interface MoonGlobeSceneProps {
   candidates: CandidateSite[];
@@ -228,7 +229,7 @@ export const MoonGlobeScene: React.FC<MoonGlobeSceneProps> = ({
     // Moon Sphere Mesh with high-contrast NASA lunar surface texture
     const moonGeom = new THREE.SphereGeometry(MOON_RADIUS, 64, 64);
     const texLoader = new THREE.TextureLoader();
-    const moonTex = texLoader.load('/data/lunar_globe.jpg');
+    const moonTex = texLoader.load(assetUrl('data/lunar_globe.jpg'));
     moonTex.colorSpace = THREE.SRGBColorSpace;
     moonTex.wrapS = THREE.RepeatWrapping;
     moonTex.wrapT = THREE.ClampToEdgeWrapping;

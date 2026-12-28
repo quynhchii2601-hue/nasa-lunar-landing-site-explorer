@@ -1,6 +1,7 @@
 import React from 'react';
 import { Sliders, MapPin, Calendar, Hourglass, Clock, Play, Sun, Radio, AlertTriangle } from 'lucide-react';
 import { CandidateSite } from '../../types';
+import { assetUrl } from '../../services/assetUrl';
 
 interface TimeAnalysisViewProps {
   candidates: CandidateSite[];
@@ -99,7 +100,7 @@ export const TimeAnalysisView: React.FC<TimeAnalysisViewProps> = ({
         <div className="glass-panel-subtle rounded-xl p-2.5 border border-nasa-border/20">
           <div className="text-[11px] text-slate-300 mb-1.5">Vị trí phân tích: {currentSite?.displayName}</div>
           <div className="relative rounded-lg overflow-hidden border border-nasa-border/30 h-28 bg-black flex items-center justify-center">
-            <img src="/data/elevation_colormap.jpg" alt="Preview" className="w-full h-full object-cover" />
+            <img src={assetUrl('data/elevation_colormap.jpg')} alt="Preview" className="w-full h-full object-cover" />
             <div className="absolute top-2 left-2 px-2 py-0.5 rounded bg-nasa-green text-black font-extrabold text-[10px]">
               {currentSite?.displayName}
             </div>

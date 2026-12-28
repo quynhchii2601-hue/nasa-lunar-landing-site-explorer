@@ -1,4 +1,5 @@
 import { CandidateSite, EphemerisEntry, TerrainDemData } from '../types';
+import { assetUrl } from './assetUrl';
 
 let cachedCandidates: CandidateSite[] | null = null;
 let cachedEphemeris: Record<string, Record<string, EphemerisEntry>> | null = null;
@@ -7,7 +8,7 @@ let cachedTerrain: TerrainDemData | null = null;
 export async function fetchCandidates(): Promise<CandidateSite[]> {
   if (cachedCandidates) return cachedCandidates;
   try {
-    const res = await fetch('/data/candidates.json');
+    const res = await fetch(assetUrl('data/candidates.json'));
     if (!res.ok) throw new Error(`HTTP error ${res.status}`);
     const data = await res.json();
     cachedCandidates = data;
@@ -21,7 +22,7 @@ export async function fetchCandidates(): Promise<CandidateSite[]> {
 export async function fetchEphemeris(): Promise<Record<string, Record<string, EphemerisEntry>>> {
   if (cachedEphemeris) return cachedEphemeris;
   try {
-    const res = await fetch('/data/ephemeris.json');
+    const res = await fetch(assetUrl('data/ephemeris.json'));
     if (!res.ok) throw new Error(`HTTP error ${res.status}`);
     const data = await res.json();
     cachedEphemeris = data;
@@ -36,14 +37,14 @@ export async function fetchTerrainDem(): Promise<TerrainDemData | null> {
   if (cachedTerrain) return cachedTerrain;
   try {
     // Attempt high-res 384x384 DEM first
-    const res = await fetch('/data/terrain_dem_384.json');
+    const res = await fetch(assetUrl('data/terrain_dem_384.json'));
     if (res.ok) {
       const data = await res.json();
       cachedTerrain = data;
       return data;
     }
     // Fallback to 256x256
-    const res256 = await fetch('/data/terrain_dem_256.json');
+    const res256 = await fetch(assetUrl('data/terrain_dem_256.json'));
     if (!res256.ok) throw new Error(`HTTP error ${res256.status}`);
     const data256 = await res256.json();
     cachedTerrain = data256;

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Sliders, Trophy, Calendar, BarChart3, Download, Check, AlertTriangle } from 'lucide-react';
 import { CandidateSite } from '../../types';
+import { assetUrl } from '../../services/assetUrl';
 
 interface CompareMcdaViewProps {
   candidates: CandidateSite[];
@@ -164,7 +165,7 @@ export const CompareMcdaView: React.FC<CompareMcdaViewProps> = ({
             <button
               onClick={() => {
                 const link = document.createElement('a');
-                link.href = '/data/ranking.csv';
+                link.href = assetUrl('data/ranking.csv');
                 link.download = 'mcda_ranking.csv';
                 link.click();
               }}

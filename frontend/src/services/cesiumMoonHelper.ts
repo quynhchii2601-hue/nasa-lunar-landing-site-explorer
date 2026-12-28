@@ -1,5 +1,6 @@
 import * as Cesium from 'cesium';
 import { CandidateSite } from '../types';
+import { assetUrl } from './assetUrl';
 
 /**
  * NASA Lunar Reference Ellipsoid
@@ -58,7 +59,7 @@ export function createMoonTrekWacProvider(): Cesium.UrlTemplateImageryProvider {
  */
 export function createLocalMoonFallbackProvider(): Cesium.SingleTileImageryProvider {
   return new Cesium.SingleTileImageryProvider({
-    url: '/data/lunar_globe.jpg',
+    url: assetUrl('data/lunar_globe.jpg'),
     ellipsoid: MoonEllipsoid,
     credit: new Cesium.Credit('NASA LRO WAC Global Photographic Mosaic'),
   });

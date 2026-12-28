@@ -1,6 +1,7 @@
 import React from 'react';
 import { Sliders, MapPin, Layers, Calendar, Hourglass, Clock, Play, Info } from 'lucide-react';
 import { CandidateSite } from '../../types';
+import { assetUrl } from '../../services/assetUrl';
 
 interface Map2DViewProps {
   candidates: CandidateSite[];
@@ -126,7 +127,7 @@ export const Map2DView: React.FC<Map2DViewProps> = ({
         {/* 2D Canvas / Map Container */}
         <div className="flex-1 relative flex items-center justify-center bg-black/60 rounded-xl overflow-hidden border border-nasa-border/20">
           <img
-            src="/data/elevation_colormap.jpg"
+            src={assetUrl('data/elevation_colormap.jpg')}
             alt="LOLA DEM 2D Map"
             className="max-h-full max-w-full object-contain rounded-lg filter contrast-125"
           />

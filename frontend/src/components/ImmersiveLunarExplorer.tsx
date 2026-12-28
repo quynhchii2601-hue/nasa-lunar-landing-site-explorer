@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { CandidateSite, EphemerisEntry, TerrainDemData, ExplorationViewMode } from '../types';
 import { useAppStore } from '../store/useAppStore';
+import { assetUrl } from '../services/assetUrl';
 
 interface ImmersiveLunarExplorerProps {
   terrainData: TerrainDemData | null;
@@ -241,7 +242,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
 
   // Load Tier 3 Local 5m LOLA DEM JSON on mount
   useEffect(() => {
-    fetch('/data/local_dem_c86.json')
+    fetch(assetUrl('data/local_dem_c86.json'))
       .then((res) => {
         if (!res.ok) throw new Error('Network response not ok');
         return res.json();
@@ -688,7 +689,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
     const texLoader = new THREE.TextureLoader();
 
     // A. NASA LROC Globe Texture
-    texLoader.load('/data/lunar_globe.jpg', (tex) => {
+    texLoader.load(assetUrl('data/lunar_globe.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = THREE.RepeatWrapping;
       tex.wrapT = THREE.ClampToEdgeWrapping;
@@ -700,7 +701,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
     });
 
     // B. LOLA DEM Regional Normal Map
-    texLoader.load('/data/lunar_normal_map.png', (tex) => {
+    texLoader.load(assetUrl('data/lunar_normal_map.png'), (tex) => {
       tex.wrapS = THREE.ClampToEdgeWrapping;
       tex.wrapT = THREE.ClampToEdgeWrapping;
       textures.current.normal = tex;
@@ -712,7 +713,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
     });
 
     // C. NASA LROC South Pole Surface Texture
-    texLoader.load('/data/lroc_surface.jpg', (tex) => {
+    texLoader.load(assetUrl('data/lroc_surface.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = THREE.ClampToEdgeWrapping;
       tex.wrapT = THREE.ClampToEdgeWrapping;
@@ -724,7 +725,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
     });
 
     // D. Elevation Heatmap Texture
-    texLoader.load('/data/elevation_colormap.jpg', (tex) => {
+    texLoader.load(assetUrl('data/elevation_colormap.jpg'), (tex) => {
       tex.colorSpace = THREE.SRGBColorSpace;
       tex.wrapS = THREE.ClampToEdgeWrapping;
       tex.wrapT = THREE.ClampToEdgeWrapping;
@@ -736,7 +737,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
     });
 
     // E. Regolith Micro Detail Normal Map
-    texLoader.load('/data/regolith_detail_normal.png', (tex) => {
+    texLoader.load(assetUrl('data/regolith_detail_normal.png'), (tex) => {
       tex.wrapS = THREE.RepeatWrapping;
       tex.wrapT = THREE.RepeatWrapping;
       tex.repeat.set(64, 64);
@@ -757,7 +758,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
 
     const MOON_RADIUS = 2.8;
     const moonGeom = new THREE.SphereGeometry(MOON_RADIUS, 64, 64);
-    const moonTex = texLoader.load('/data/moon_1024.jpg');
+    const moonTex = texLoader.load(assetUrl('data/moon_1024.jpg'));
     moonTex.colorSpace = THREE.SRGBColorSpace;
     moonTex.wrapS = THREE.RepeatWrapping;
     moonTex.wrapT = THREE.ClampToEdgeWrapping;
@@ -775,7 +776,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
     const sunGroup = new THREE.Group();
     sunGroup.name = 'sun_celestial_group';
 
-    const sunTex = texLoader.load('/data/sun_texture_1024.jpg');
+    const sunTex = texLoader.load(assetUrl('data/sun_texture_1024.jpg'));
     sunTex.colorSpace = THREE.SRGBColorSpace;
 
     const SUN_RADIUS = 6.5;
@@ -823,7 +824,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
     const earthGroup = new THREE.Group();
     earthGroup.name = 'earth_celestial_group';
 
-    const earthTex = texLoader.load('/data/earth_atmos_2048.jpg');
+    const earthTex = texLoader.load(assetUrl('data/earth_atmos_2048.jpg'));
     earthTex.colorSpace = THREE.SRGBColorSpace;
 
     const EARTH_RADIUS = 4.8;
@@ -839,7 +840,7 @@ export const ImmersiveLunarExplorer: React.FC<ImmersiveLunarExplorerProps> = ({
     earthMeshRef.current = earthMesh;
 
     // Realistic Cloud Layer around Earth
-    const cloudTex = texLoader.load('/data/earth_clouds.png');
+    const cloudTex = texLoader.load(assetUrl('data/earth_clouds.png'));
     cloudTex.colorSpace = THREE.SRGBColorSpace;
     const cloudMat = new THREE.MeshStandardMaterial({
       map: cloudTex,

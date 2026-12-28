@@ -19,6 +19,7 @@ import {
   ExternalLink,
 } from 'lucide-react';
 import { useAppStore } from '../../store/useAppStore';
+import { assetUrl } from '../../services/assetUrl';
 
 export const HomePage: React.FC = () => {
   const { candidates, selectedSiteId, setSelectedSiteId, setCurrentPage, setViewMode } = useAppStore();
@@ -99,7 +100,7 @@ export const HomePage: React.FC = () => {
 
     // Try loading realistic LROC texture
     textureLoader.load(
-      '/data/lunar_realistic_lroc.jpg',
+      assetUrl('data/lunar_realistic_lroc.jpg'),
       (tex) => {
         tex.wrapS = THREE.ClampToEdgeWrapping;
         tex.wrapT = THREE.ClampToEdgeWrapping;
@@ -108,7 +109,7 @@ export const HomePage: React.FC = () => {
       },
       undefined,
       () => {
-        textureLoader.load('/data/lunar_globe.jpg', (fallbackTex) => {
+        textureLoader.load(assetUrl('data/lunar_globe.jpg'), (fallbackTex) => {
           moonMat.map = fallbackTex;
           moonMat.needsUpdate = true;
         });
