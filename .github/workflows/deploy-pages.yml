@@ -32,6 +32,10 @@ jobs:
       - name: Build frontend
         working-directory: frontend
         run: npm run build
+      - name: Place Cesium assets under the Pages base path
+        run: |
+          mv frontend/dist/nasa-lunar-landing-site-explorer/cesium frontend/dist/cesium
+          rmdir frontend/dist/nasa-lunar-landing-site-explorer
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact
