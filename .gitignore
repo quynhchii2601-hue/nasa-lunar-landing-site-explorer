@@ -1,0 +1,36 @@
+# Python environments and generated files
+.venv/
+venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.pytest_tmp/
+.coverage
+htmlcov/
+
+# Local data, caches, and generated exports
+data/cache/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+exports/
+*.zip
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/dist-*/
+frontend/coverage/
+
+# Local secrets and editor/OS files
+.env
+.env.*
+!.env.example
+*.local
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

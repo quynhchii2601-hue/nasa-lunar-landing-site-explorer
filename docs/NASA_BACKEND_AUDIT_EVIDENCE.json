@@ -1,0 +1,431 @@
+{
+  "audited_at": "2026-11-13T22:19:00.610210+07:00",
+  "timezone": "Asia/Saigon",
+  "scope": "read-only repository audit; no physical certification",
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "tests": [
+    {
+      "command": ".venv/Scripts/python.exe -m pytest tests horizon_v2/test_engine.py -q -p no:cacheprovider --basetemp=.pytest_tmp_backend_gap_audit_20261113",
+      "passed": 195,
+      "failed": 0,
+      "wall_report_s": 24.4
+    },
+    {
+      "command": "horizon_v2/numerical_study/.venv/Scripts/python.exe -m unittest horizon_v2.test_arb -v",
+      "passed": 16,
+      "failed": 0,
+      "wall_report_s": 0.31
+    }
+  ],
+  "runs": [
+    {
+      "path": "data\\processed\\site04_phase3",
+      "result_class": "NASA_DERIVED_STRICT_PARTIAL",
+      "status": "partial_unknown_horizon_or_ephemeris",
+      "horizon": {
+        "method": "body_fixed_3d",
+        "observer_height_m": 2,
+        "search_radius_m": 285000,
+        "azimuth_step_deg": 0.5,
+        "distance_step_m": 5,
+        "far_field_certified": false,
+        "convergence_radii_m": [
+          50000,
+          100000,
+          150000,
+          200000,
+          250000,
+          275000,
+          285000
+        ],
+        "convergence_tolerance_deg": 0.01,
+        "terrain_ceiling_m": null,
+        "distance_steps_m": [
+          5,
+          20,
+          80
+        ],
+        "certification_scope": "strict_unknown_beyond_finite_DEM"
+      },
+      "csv_row_counts": {
+        "blocked_scenarios.csv": 120,
+        "ephemeris.csv": 4040,
+        "ephemeris_21day_prefetch.csv": 4040,
+        "footprints.csv": 8,
+        "horizon.csv": 5760,
+        "horizon_convergence.csv": 40320,
+        "horizon_quality.csv": 5760,
+        "ranking.csv": 0,
+        "scenarios.csv": 0,
+        "sites.csv": 8,
+        "visibility.csv": 4040
+      },
+      "horizon_status_counts": {
+        "unknown": 5760
+      },
+      "site_ids": [
+        "SITE04_R1641_C86",
+        "SITE04_R2851_C966",
+        "SITE04_R2646_C386",
+        "SITE04_R1296_C3136",
+        "SITE04_R946_C91",
+        "SITE04_R1426_C321",
+        "SITE04_R3161_C611",
+        "SITE04_R2596_C951"
+      ]
+    },
+    {
+      "path": "data\\processed\\site04_phase3\\conditional_ceiling_12000m",
+      "result_class": "NASA_DERIVED_CONDITIONAL_MODEL",
+      "status": "evaluated_under_declared_model",
+      "horizon": {
+        "method": "body_fixed_3d",
+        "observer_height_m": 2,
+        "search_radius_m": 285000,
+        "azimuth_step_deg": 0.5,
+        "distance_step_m": 5,
+        "far_field_certified": false,
+        "convergence_radii_m": [
+          50000,
+          100000,
+          150000,
+          200000,
+          250000,
+          275000,
+          285000
+        ],
+        "convergence_tolerance_deg": 0.01,
+        "terrain_ceiling_m": 12000.0,
+        "distance_steps_m": [
+          5,
+          20,
+          80
+        ],
+        "certification_scope": "sampled_surface_converged_under_explicit_ceiling"
+      },
+      "csv_row_counts": {
+        "blocked_scenarios.csv": 0,
+        "ephemeris.csv": 4040,
+        "horizon.csv": 5760,
+        "horizon_quality.csv": 5760,
+        "ranking.csv": 19,
+        "scenarios.csv": 120,
+        "sites.csv": 8,
+        "visibility.csv": 4040
+      },
+      "horizon_status_counts": {
+        "complete": 5760
+      },
+      "site_ids": [
+        "SITE04_R1641_C86",
+        "SITE04_R2851_C966",
+        "SITE04_R2646_C386",
+        "SITE04_R1296_C3136",
+        "SITE04_R946_C91",
+        "SITE04_R1426_C321",
+        "SITE04_R3161_C611",
+        "SITE04_R2596_C951"
+      ]
+    }
+  ],
+  "preserved_output_checksums": [
+    {
+      "path": "E:\\NASA\\data\\processed\\demo\\ephemeris.csv",
+      "expected": "3fcbb18b97235f7cfe22cc359cfeaac9ffece3740a54d9ba593b375addb80504",
+      "actual": "3fcbb18b97235f7cfe22cc359cfeaac9ffece3740a54d9ba593b375addb80504",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\demo\\horizon.csv",
+      "expected": "d04697e835d55b452a2cf09f7716e72f6131debd872a8d07c89ba1c7f887618d",
+      "actual": "d04697e835d55b452a2cf09f7716e72f6131debd872a8d07c89ba1c7f887618d",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\demo\\metrics.json",
+      "expected": "45fa5fcda9561bd283944b5917d9e9977a9a2f8449cb1dced57e102bf41d6826",
+      "actual": "45fa5fcda9561bd283944b5917d9e9977a9a2f8449cb1dced57e102bf41d6826",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\demo\\ranking.csv",
+      "expected": "f31caa99c4c2a551e0b8ccb01c576935843d855069d390f6ad6a0090029a8651",
+      "actual": "f31caa99c4c2a551e0b8ccb01c576935843d855069d390f6ad6a0090029a8651",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\demo\\run_manifest.json",
+      "expected": "8118f3468f554e67464a3465f8e4e5bfe7d398fcc0df5aa1c0b0188555ceec3f",
+      "actual": "8118f3468f554e67464a3465f8e4e5bfe7d398fcc0df5aa1c0b0188555ceec3f",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\demo\\scenarios.csv",
+      "expected": "69e73d13c62a92d58dec9ee155140c4e57e6e1f6b714f2baf65c60e1b042432b",
+      "actual": "69e73d13c62a92d58dec9ee155140c4e57e6e1f6b714f2baf65c60e1b042432b",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\demo\\sites.csv",
+      "expected": "dc17b96d0c77e4ec13bd56fa9b3b2808b05661492d164b85f35a87737e79601a",
+      "actual": "dc17b96d0c77e4ec13bd56fa9b3b2808b05661492d164b85f35a87737e79601a",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\demo\\visibility.csv",
+      "expected": "820b322c7764c5bae7a39742ad2d035dc7611c91a611874bde5ae4f91c4b1c32",
+      "actual": "820b322c7764c5bae7a39742ad2d035dc7611c91a611874bde5ae4f91c4b1c32",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\aspect.tif",
+      "expected": "f991cecafdf7edf960a9738db46a026b6afa3c7578d88ab7381b819b016f7bd6",
+      "actual": "f991cecafdf7edf960a9738db46a026b6afa3c7578d88ab7381b819b016f7bd6",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\blocked_scenarios.csv",
+      "expected": "bf0d6301d6cbefdf95b407061abbe3560f7da0c5c803ed397ea0d93ca92706c5",
+      "actual": "bf0d6301d6cbefdf95b407061abbe3560f7da0c5c803ed397ea0d93ca92706c5",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\ephemeris.csv",
+      "expected": "0b42dd328133050eefb74d88c8933fd9b1228b7871190b4e4be5c20e3ea7ad8f",
+      "actual": "0b42dd328133050eefb74d88c8933fd9b1228b7871190b4e4be5c20e3ea7ad8f",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\ephemeris_summary.json",
+      "expected": "7eca6fadb5383763caffc77c29aa1768eff3c250ac87313cd05fcc73e931b16d",
+      "actual": "7eca6fadb5383763caffc77c29aa1768eff3c250ac87313cd05fcc73e931b16d",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\footprints.csv",
+      "expected": "fb6cc7cc17fa62312972f4765f6b22e9f1e876687c4eba59073a6c72cd5c3cab",
+      "actual": "fb6cc7cc17fa62312972f4765f6b22e9f1e876687c4eba59073a6c72cd5c3cab",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\horizon.csv",
+      "expected": "2daf33d603fffaaf8a40371c9d991eb1125e8f6b6de9dcbefb91968c29a639b3",
+      "actual": "2daf33d603fffaaf8a40371c9d991eb1125e8f6b6de9dcbefb91968c29a639b3",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\horizon_local_diagnostics.csv",
+      "expected": "8a8f646e6bd720acb531053c2f6d5bfe5fe6d7440426c97ead535908676b0a64",
+      "actual": "8a8f646e6bd720acb531053c2f6d5bfe5fe6d7440426c97ead535908676b0a64",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\lroc_on_dem.tif",
+      "expected": "467abff32208e8c2c0e00d6605338ed550c0769963a89b4a61e85ab0be3d874d",
+      "actual": "467abff32208e8c2c0e00d6605338ed550c0769963a89b4a61e85ab0be3d874d",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\metrics.json",
+      "expected": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "actual": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\ranking.csv",
+      "expected": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+      "actual": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\raster_metadata.json",
+      "expected": "8efa88e09b140aced3ff0e0eab5277f8a76ead4dbc1b6d3be498eafde37f1874",
+      "actual": "8efa88e09b140aced3ff0e0eab5277f8a76ead4dbc1b6d3be498eafde37f1874",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\run_manifest.json",
+      "expected": "4a6694a37ac10d54acd56ddfb4d7c5bec6f31bb4b22877d116957afb19c22e7e",
+      "actual": "4a6694a37ac10d54acd56ddfb4d7c5bec6f31bb4b22877d116957afb19c22e7e",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\scenarios.csv",
+      "expected": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+      "actual": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\sites.csv",
+      "expected": "b01261ae767a6a1fe21e8bc45d106395ebb641773d389bc0ceb7ce4a60be5e7d",
+      "actual": "b01261ae767a6a1fe21e8bc45d106395ebb641773d389bc0ceb7ce4a60be5e7d",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\slope.tif",
+      "expected": "2e6fdca8aa2f00c3bbe8059d9d3ebcb9190c35864ec2786ba80b647ce76d240f",
+      "actual": "2e6fdca8aa2f00c3bbe8059d9d3ebcb9190c35864ec2786ba80b647ce76d240f",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\slope_comparison.json",
+      "expected": "cff7d183753e3e7be522608e6180a039c7b0e2e40998f21232c8cf39f79e7f93",
+      "actual": "cff7d183753e3e7be522608e6180a039c7b0e2e40998f21232c8cf39f79e7f93",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\terrain_screening.csv",
+      "expected": "d5df7c13d9ee45e26e20ef40f26324975ec92ede28c810a8d621251c0f03dc73",
+      "actual": "d5df7c13d9ee45e26e20ef40f26324975ec92ede28c810a8d621251c0f03dc73",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\tri.tif",
+      "expected": "ca733390b30b8890952358668ade14853301bbeb9a094454d0fe9042affbf966",
+      "actual": "ca733390b30b8890952358668ade14853301bbeb9a094454d0fe9042affbf966",
+      "match": true
+    },
+    {
+      "path": "E:\\NASA\\data\\processed\\site04_real\\visibility.csv",
+      "expected": "d79a0d356b1ecea461510eb8ca1f91f3aeb19cdcc693a6441e83ed6cbc95cda3",
+      "actual": "d79a0d356b1ecea461510eb8ca1f91f3aeb19cdcc693a6441e83ed6cbc95cda3",
+      "match": true
+    }
+  ],
+  "raw_source_checksums": [
+    {
+      "kind": "dem",
+      "path": "E:\\NASA\\data\\raw\\lola\\Site04_final_adj_5mpp_surf.tif",
+      "expected": "38ff70dbdf2f066c2cfa94a646c3a59d653ce7f6b4528b15fc1b43ee397ce758",
+      "actual": "38ff70dbdf2f066c2cfa94a646c3a59d653ce7f6b4528b15fc1b43ee397ce758",
+      "match": true
+    },
+    {
+      "kind": "slope",
+      "path": "E:\\NASA\\data\\raw\\lola\\Site04_final_adj_5mpp_slp.tif",
+      "expected": "ec3cfa184b114d95aff498e7452764a8569737ae829e7ff3efd38d5187182579",
+      "actual": "ec3cfa184b114d95aff498e7452764a8569737ae829e7ff3efd38d5187182579",
+      "match": true
+    },
+    {
+      "kind": "lroc",
+      "path": "E:\\NASA\\data\\raw\\lroc\\WAC_ROI_SOUTH_SUMMER_128P.TIF",
+      "expected": "cb04d5b913ea496cfd66cc2b78c96bdae1eef99d90eb8ccb876ff09a82dd2348",
+      "actual": "cb04d5b913ea496cfd66cc2b78c96bdae1eef99d90eb8ccb876ff09a82dd2348",
+      "match": true
+    }
+  ],
+  "input_snapshot_sha256": {
+    "data\\processed\\demo\\ephemeris.csv": "3fcbb18b97235f7cfe22cc359cfeaac9ffece3740a54d9ba593b375addb80504",
+    "data\\processed\\demo\\horizon.csv": "d04697e835d55b452a2cf09f7716e72f6131debd872a8d07c89ba1c7f887618d",
+    "data\\processed\\demo\\metrics.json": "45fa5fcda9561bd283944b5917d9e9977a9a2f8449cb1dced57e102bf41d6826",
+    "data\\processed\\demo\\ranking.csv": "f31caa99c4c2a551e0b8ccb01c576935843d855069d390f6ad6a0090029a8651",
+    "data\\processed\\demo\\run_manifest.json": "8118f3468f554e67464a3465f8e4e5bfe7d398fcc0df5aa1c0b0188555ceec3f",
+    "data\\processed\\demo\\scenarios.csv": "69e73d13c62a92d58dec9ee155140c4e57e6e1f6b714f2baf65c60e1b042432b",
+    "data\\processed\\demo\\sites.csv": "dc17b96d0c77e4ec13bd56fa9b3b2808b05661492d164b85f35a87737e79601a",
+    "data\\processed\\demo\\visibility.csv": "820b322c7764c5bae7a39742ad2d035dc7611c91a611874bde5ae4f91c4b1c32",
+    "data\\processed\\site04_phase3\\blocked_scenarios.csv": "473e687a5b481af5cfebab2cb64141c79da082c30151376354d43d1af6e0b86a",
+    "data\\processed\\site04_phase3\\candidate_selection.json": "754434780c0527b5568ba1d8889bd17db08b9da0b0e67a0090b804d59bce0269",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\blocked_scenarios.csv": "78f151aee55af23863d0d0b4f2f6c1d199c40f65fdcf1aabee3f96c5c64cdd45",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\ephemeris.csv": "80098d49e3149031c302a083e1f301653506b06b69fa2055ff2c238dd0e08de6",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\horizon.csv": "a16d6c46d5420f89030172dead306c9032b92a9a6dbb20ebf17be5e7085dd1bf",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\horizon_quality.csv": "9b8d5d1fa76b51cd2904bb913e7810f84fdaa2a90896919a36e4e77451a4e8cc",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\metrics.json": "f81acfad96650a7f54bfdb8a4fa74771ee72e7104779bea30052e414a965fb43",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\ranking.csv": "e205cbfbc528cdd2dadada93c16b824e791665a1ef1a69b301b38d5dbe63801d",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\run_manifest.json": "90416b69eaab3b88a4d122c9ba1652449fc218d4fd24f61804e33532e2e92849",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\scenarios.csv": "fc76e0a4798682539da83121e0766b199ba3a3f372fa0d0bcc8bd9d0e56da169",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\sites.csv": "708edd1c49a09a3f797d58841e84a90e02d0e2443e58f172078a0249929e7ee2",
+    "data\\processed\\site04_phase3\\conditional_ceiling_12000m\\visibility.csv": "328f4eb7a7f80221274baca9fb380d3be32c2d175f20d59dc441c86e160b638e",
+    "data\\processed\\site04_phase3\\dem_overlap.json": "d230af804894c6f6e07c12e14371b6393adbc6c63ac8eaa4db4890edad5c6b02",
+    "data\\processed\\site04_phase3\\ephemeris.csv": "80098d49e3149031c302a083e1f301653506b06b69fa2055ff2c238dd0e08de6",
+    "data\\processed\\site04_phase3\\ephemeris_21day_prefetch.csv": "80098d49e3149031c302a083e1f301653506b06b69fa2055ff2c238dd0e08de6",
+    "data\\processed\\site04_phase3\\footprints.csv": "49594d55021cb5895c250743a3c41cf83a6961442b8d96aa073f31e681349b58",
+    "data\\processed\\site04_phase3\\horizon.csv": "ed3d4b73238210f35537575438285ce561ff14a796e4ee45a3b5f1000069f622",
+    "data\\processed\\site04_phase3\\horizon_convergence.csv": "33f9d5816016ac3adcf419d90f4a4de804531c7c788c1b9cf19d3f7fc966bb61",
+    "data\\processed\\site04_phase3\\horizon_quality.csv": "6d394f1a745f26d7850a58938f1e231a98a002015887d8a90b5f66c648a2166f",
+    "data\\processed\\site04_phase3\\horizons_21day_prefetch.json": "9fa615bd49007b3f53f32b8dc09a63748701f2dca9e9ef0cb357e49eff546f3d",
+    "data\\processed\\site04_phase3\\horizons_provenance.json": "3092008b37b9b0202fd5c68d81f2dbb61d25dbb219d5d8d38deb7369656dd766",
+    "data\\processed\\site04_phase3\\metrics.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "data\\processed\\site04_phase3\\ranking.csv": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+    "data\\processed\\site04_phase3\\run_manifest.json": "ef58a7c9c5bf786d24f933ec00676af5cc1167c9ffe12d80d55492ef83e9cb7b",
+    "data\\processed\\site04_phase3\\scenarios.csv": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+    "data\\processed\\site04_phase3\\sites.csv": "708edd1c49a09a3f797d58841e84a90e02d0e2443e58f172078a0249929e7ee2",
+    "data\\processed\\site04_phase3\\visibility.csv": "eca1f38739a40d2b6b8424ab9d49452a40d70d9b8da589ff9dc186950f85df0e",
+    "data\\processed\\site04_phase3\\wide_dem_metadata.json": "be4ba00ae17cb15c17e81c8382888d91d2f2a887b6932030cfda50d1b4a72af7",
+    "data\\processed\\site04_phase3_1_final\\mcda_weight_sensitivity.json": "95a329d203decfdc431ecd98b3a88c0ee43cd418f7e5231033fa5e13a1834e97",
+    "data\\processed\\site04_phase3_1_final\\solar_incidence_real.csv": "f590e17ebf9dee804d71df56b1ac7b22691d24300b51dc151f8c36741b4653db",
+    "data\\processed\\site04_phase3_1_final\\state_transitions.json": "826ba1cb66dce6718945a12c458640832c34ed5d340cc3eb1b5b341f1a62ca69",
+    "data\\processed\\site04_phase3_1_final\\time_sensitivity.csv": "576476d4cbcc21588b35d1e85ae9ad59e3261caedeeceb135d0bd3b85e84bac5",
+    "data\\processed\\site04_real\\aspect.tif": "f991cecafdf7edf960a9738db46a026b6afa3c7578d88ab7381b819b016f7bd6",
+    "data\\processed\\site04_real\\blocked_scenarios.csv": "bf0d6301d6cbefdf95b407061abbe3560f7da0c5c803ed397ea0d93ca92706c5",
+    "data\\processed\\site04_real\\ephemeris.csv": "0b42dd328133050eefb74d88c8933fd9b1228b7871190b4e4be5c20e3ea7ad8f",
+    "data\\processed\\site04_real\\ephemeris_summary.json": "7eca6fadb5383763caffc77c29aa1768eff3c250ac87313cd05fcc73e931b16d",
+    "data\\processed\\site04_real\\footprints.csv": "fb6cc7cc17fa62312972f4765f6b22e9f1e876687c4eba59073a6c72cd5c3cab",
+    "data\\processed\\site04_real\\horizon.csv": "2daf33d603fffaaf8a40371c9d991eb1125e8f6b6de9dcbefb91968c29a639b3",
+    "data\\processed\\site04_real\\horizon_local_diagnostics.csv": "8a8f646e6bd720acb531053c2f6d5bfe5fe6d7440426c97ead535908676b0a64",
+    "data\\processed\\site04_real\\lroc_on_dem.tif": "467abff32208e8c2c0e00d6605338ed550c0769963a89b4a61e85ab0be3d874d",
+    "data\\processed\\site04_real\\metrics.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "data\\processed\\site04_real\\ranking.csv": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+    "data\\processed\\site04_real\\raster_metadata.json": "8efa88e09b140aced3ff0e0eab5277f8a76ead4dbc1b6d3be498eafde37f1874",
+    "data\\processed\\site04_real\\run_manifest.json": "4a6694a37ac10d54acd56ddfb4d7c5bec6f31bb4b22877d116957afb19c22e7e",
+    "data\\processed\\site04_real\\scenarios.csv": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+    "data\\processed\\site04_real\\sites.csv": "b01261ae767a6a1fe21e8bc45d106395ebb641773d389bc0ceb7ce4a60be5e7d",
+    "data\\processed\\site04_real\\slope.tif": "2e6fdca8aa2f00c3bbe8059d9d3ebcb9190c35864ec2786ba80b647ce76d240f",
+    "data\\processed\\site04_real\\slope_comparison.json": "cff7d183753e3e7be522608e6180a039c7b0e2e40998f21232c8cf39f79e7f93",
+    "data\\processed\\site04_real\\terrain_screening.csv": "d5df7c13d9ee45e26e20ef40f26324975ec92ede28c810a8d621251c0f03dc73",
+    "data\\processed\\site04_real\\tri.tif": "ca733390b30b8890952358668ade14853301bbeb9a094454d0fe9042affbf966",
+    "data\\processed\\site04_real\\visibility.csv": "d79a0d356b1ecea461510eb8ca1f91f3aeb19cdcc693a6441e83ed6cbc95cda3",
+    "docs\\SRS.md": "bb7139a0468b0489ba56e6b9bade8f602b58be02697ee81624ff2ef26028ddb1",
+    "docs\\SRS_FRONTEND.md": "d8433a22f79268b3792d5d850e717f7574c1e3527542ede7f2dbba6b273f5173",
+    "frontend\\src\\components\\pages\\CompareMcdaView.tsx": "a13a4ad708fb564a169f6967dd139310497cc784f903821f08488e61bcd1091a",
+    "frontend\\src\\services\\dataService.ts": "bc0dfe1d1d9e1ee74536caf31301d69cee2abfae118871f4b459e10c6a033a79",
+    "HORIZON_AUDIT.md": "382d94bff3fd7bc55e3d2d5508137a893c911fa368f8b95e162a31add118c5c6",
+    "HORIZON_IMPROVEMENT_PLAN.md": "c5199aa7f062449642bd2494f9cabadcb9564508fca379f3e7c0f0b16f63da92",
+    "HORIZON_NUMERICAL_BACKEND_STUDY.md": "0d24972aef335a6b52536da24b55c19077671143f18e9cd5c0d97cae127c1637",
+    "horizon_v2\\arb_adapter.py": "680631d1d56529ca18cd03e4e6ac7a91d41dd7ca7dc05c197905d33e8f77c216",
+    "horizon_v2\\arb_engine.py": "219b05b0c3c294da5e3438e24a810aee1be230deeb22029ba202385c032b1483",
+    "horizon_v2\\benchmark_arb.py": "d50abf29fb418619ca231bc97fd904c7d7aa2cd36dd368c27337a6cccc761e8d",
+    "horizon_v2\\benchmark_g1.py": "54ceb8b0965baf481bf00008f4d58f6e72e208508dff6a8e879ee7b505ff570d",
+    "horizon_v2\\engine.py": "f205a00febe626ee79abccd6ebff2a89e52bb0f2453575d0828ac8a961f9cebf",
+    "horizon_v2\\test_arb.py": "9d98c50b90dffe8f04871041082ee484cd085efbf22e7ec3a7c04ff7ce8a94a1",
+    "horizon_v2\\test_engine.py": "8ef96597cdd1cb85b4159c303208313bd829c168eec656a59b89d6e8b0844bfe",
+    "HORIZON_V2_ARB_INTEGRATION_REPORT.md": "fca7cdd68d13911bd523cf802e918fc60c9768605e0feec5be0d5a97575be4c1",
+    "HORIZON_V2_G1_CERTIFICATION_REPORT.md": "00459e059674c80bed51310fd5c3098d6d609a3e880a2d815d24f2629d1c5795",
+    "HORIZON_V2_G1_FINAL_REPORT.md": "0781e224cb5d87901cc22648f33fb1d83cabd4a2a526e899c3d1755eb52e4457",
+    "HORIZON_V2_G1_G2_REPORT.md": "1e9bfa83aee9b806ffd5aae7825ed0afcd86b1df594617fd9187f045f64b75d0",
+    "HORIZON_V2_G1_TOPOLOGY_REPORT.md": "d65aa5706f615b43e5af3346709e569d65890765d16094ddfaeb78874baeb37c",
+    "lunar_model\\__init__.py": "0888b5da66853033e29477c9a52f17ef5fce330d948eb601eff0e573d14623df",
+    "lunar_model\\astronomy.py": "9f12bf56b744a490d20c4ae7448a92749c2a9b24d3309e22e481009d99bfc540",
+    "lunar_model\\candidates.py": "880d90d9397a06f4e22e24022f8e59d94620ac701175987fa8f8beb7e7d3093c",
+    "lunar_model\\config.py": "1bb0ca05ff05067f20093661f86f418bbb8c3a2edf19bf590a9ac3ead5270437",
+    "lunar_model\\horizons.py": "e36e39da5cafb707cd060b75671b2aead8a66110eef8cb05299ce275c608dd8d",
+    "lunar_model\\io.py": "594e499ba8ee42a015befd09dc7999b2a4e95fa05ed7b9cf9b2e71d1ea1e3aba",
+    "lunar_model\\metrics.py": "4414cab71dc6dc75c35f36fc9a2c98aaf4778d8c52778c2065a1e7f9f92126b2",
+    "lunar_model\\multiscale_horizon.py": "0e2d4d0ad9782a24d8ce79265d8bb2e68016bd11d1f2562344e77fdab7535e64",
+    "lunar_model\\optimization.py": "e69b7190129d867591520003ec5b0921c2212187a20d9a66f367d65ef45c35a3",
+    "lunar_model\\phase2.py": "4c3be9cfcbd252b55153178bef576463c7052918f21263b6962d932112a48e9d",
+    "lunar_model\\phase3.py": "e17a12357594893d62b6978a3ac4bebac01f92a348f46065db45dd877a553082",
+    "lunar_model\\pipeline.py": "d2e00f519c8b2f77999ac7be3162ce0ca80ae8eb5e9787837b5c51b011eac3b2",
+    "lunar_model\\range_cache.py": "ca1b827c8e677c173adf093066fbe9e773de5272f3f1ed34a36d9f0495080dad",
+    "lunar_model\\raster.py": "cef0d4d5e450edf6815b17134ae39b5e56610faf1d1df923d7b481bbd1becd50",
+    "lunar_model\\schemas.py": "b9a046a3c632d79d3a6922a24dcab120a8fe289d92f8fbfdada7c65c00e227ef",
+    "lunar_model\\scoring.py": "cd48e4bd79d1215d89646f71e5590b891ac7f6e8b651d5d2085befc9e12772be",
+    "lunar_model\\terrain.py": "711db762db40d7a8902446b1300815c561a5eca6ee94b6047161d407bc93e8eb",
+    "lunar_model\\timebase.py": "a5cd0cc37799cc98af0a1eac6a135340bca61d024a61a41ca37f73bf9ba0b967",
+    "lunar_model\\validation.py": "c28dc6128b34277ca8b0442e445ad1a2689358309d2173303442875df5053140",
+    "lunar_model\\visibility.py": "3f22465171a6e6384bd4f3525d438a6249e66600c1f4b097096fb8ef05f47830",
+    "lunar_model\\wide_dem.py": "49b70c9d11074d4d1c0682abc38de0930f115cef0a1ef1a7bbedc18bac0f3d36",
+    "pyproject.toml": "4951e572bfd90e87e3061d38f88078253b0e3b85cd2c825f72c08f00653a72cc",
+    "scripts\\prepare_frontend_assets.py": "d30c90c1acdf2df7888690741c3d6bcde0387b8f7d07c60e4a17df5152e6cecf"
+  },
+  "nac_file": {
+    "path": "data/raw/lroc/nac/NAC_POLE_SOUTH_CM_AVG_P892S2250.TIF",
+    "size_bytes": 2069522710,
+    "width": 45488,
+    "height": 45488,
+    "resolution_m": 1,
+    "nodata_tag": null,
+    "note": "Header inspected only; NAC source provenance, full hash and registration not independently validated in this audit"
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "case": "ridge_enclosure",
+    "wall_s": 0.06544479999865871,
+    "cpu_s": 0.046875,
+    "rss_after_bytes": 27299840,
+    "nodes": 418,
+    "bits": 128,
+    "status": "unresolved_topology",
+    "reason": "finite_declared_model_only",
+    "events": 0,
+    "corner_candidates": 0,
+    "L": "230093677126080675337411276728164956045/2658455991569831745807614120560689152",
+    "U": "90775111/1048576",
+    "width_deg": 0.018270290703191926
+  },
+  {
+    "case": "ridge_with_roots",
+    "wall_s": 0.24412789999769302,
+    "cpu_s": 0.25,
+    "rss_after_bytes": 27402240,
+    "nodes": 3722,
+    "bits": 128,
+    "status": "unresolved_topology",
+    "reason": "contact_classification",
+    "events": 43,
+    "corner_candidates": 42,
+    "L": "230093677126080675337411276728164956045/2658455991569831745807614120560689152",
+    "U": "726171057/8388608",
+    "width_deg": 0.014714158386602571
+  },
+  {
+    "case": "seam_5_20_80",
+    "wall_s": 0.1744025000007241,
+    "cpu_s": 0.171875,
+    "rss_after_bytes": 27467776,
+    "nodes": 1752,
+    "bits": 128,
+    "status": "unresolved_topology",
+    "reason": "contact_classification",
+    "events": 15,
+    "corner_candidates": 12,
+    "L": "104297445652197374866496065743526992129/1329227995784915872903807060280344576",
+    "U": "164586061/2097152",
+    "width_deg": 0.016072378700539455
+  }
+]

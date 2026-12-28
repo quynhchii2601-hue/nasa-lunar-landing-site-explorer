@@ -1,0 +1,571 @@
+{
+  "audit_time_utc": "2026-11-12T16:56:23.658916+00:00",
+  "checks": [
+    {
+      "id": "A01_Riley_8_neighbors",
+      "status": "passed",
+      "details": {
+        "squared_differences_sum": 204,
+        "expected_m": "14.28285685708569999599879962",
+        "actual_m": 14.2828568570857
+      }
+    },
+    {
+      "id": "A02_Horn_plane",
+      "status": "passed",
+      "details": {
+        "p": 0.1,
+        "q": 0.2,
+        "slope_deg": 12.604382648379183,
+        "tri_m": 2.7386127875258306,
+        "expected_aspect_deg": 206.565051177078
+      }
+    },
+    {
+      "id": "A03_true_north_analytic_Jacobian",
+      "status": "passed",
+      "details": {
+        "longitude_deg": 37,
+        "latitude_deg": -89,
+        "expected_aspect_deg": 296.434948822922,
+        "actual_aspect_deg": 296.4349487492785,
+        "expected_slope_deg": 12.598292331570708,
+        "actual_slope_deg": 12.598292356380622
+      }
+    },
+    {
+      "id": "A04_spherical_full_3D_vectors",
+      "status": "passed",
+      "details": [
+        {
+          "distance_m": 100,
+          "expected_deg": 4.572256635448401,
+          "actual_deg": 4.572256635617762
+        },
+        {
+          "distance_m": 285000,
+          "expected_deg": -4.572220668525496,
+          "actual_deg": -4.572220668525483
+        },
+        {
+          "distance_m": 10000,
+          "expected_deg": -0.16488943108399562,
+          "actual_deg": -0.16488943108350843
+        }
+      ]
+    },
+    {
+      "id": "A05_NoData",
+      "status": "passed",
+      "details": {
+        "gradient_hole_retained": true,
+        "bilinear_hole_retained": true,
+        "nested_hole_not_filled": true
+      }
+    },
+    {
+      "id": "A06_visibility_wrap_and_equality",
+      "status": "passed",
+      "details": {
+        "interpolated_horizon_deg": 5,
+        "sun_equal_is_visible": false,
+        "earth_above_is_visible": true
+      }
+    },
+    {
+      "id": "A07_time_168_and_partial_intervals",
+      "status": "passed",
+      "details": {
+        "seven_days": {
+          "sun_hours": 168.0,
+          "sun_ratio_pct": 100.0,
+          "max_dark_hours": 0.0,
+          "earth_hours": 168.0,
+          "earth_ratio_pct": 100.0,
+          "max_comm_gap_hours": 0.0,
+          "both_hours": 168.0,
+          "both_ratio_pct": 100.0
+        },
+        "partial_2_5h": {
+          "sun_hours": 1.0,
+          "sun_ratio_pct": 40.0,
+          "max_dark_hours": 1.0,
+          "earth_hours": 0.5,
+          "earth_ratio_pct": 20.0,
+          "max_comm_gap_hours": 2.0,
+          "both_hours": 0,
+          "both_ratio_pct": 0.0
+        }
+      }
+    },
+    {
+      "id": "A08_hourly_alias_counterexample",
+      "status": "passed",
+      "details": {
+        "kind": "Synthetic counterexample, NOT measured NASA error",
+        "hourly_samples_visible_pct": 100.0,
+        "assumed_shadow_each_hour_minutes": [
+          20,
+          40
+        ],
+        "continuous_visible_hours": "112",
+        "continuous_visible_pct": "66.66666666666666666666666667",
+        "conclusion": "100% hourly samples do not prove continuously visible"
+      }
+    },
+    {
+      "id": "A09_normalization",
+      "status": "passed",
+      "details": {
+        "benefit_25_of_100": 0.25,
+        "cost_5_of_20": 0.75,
+        "weights": [
+          0.35,
+          0.35,
+          0.2,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": "A10_constraints_before_ranking",
+      "status": "passed",
+      "details": {
+        "rejected": "A",
+        "ranked": [
+          "B"
+        ],
+        "score_B": 0.72
+      }
+    },
+    {
+      "id": "A11_MAE_hand",
+      "status": "passed",
+      "details": {
+        "pixel_count": 2,
+        "mae_deg": 1.5,
+        "rmse_deg": 1.5811388300841898,
+        "bias_deg": -1.5,
+        "p95_absolute_difference_deg": 1.95,
+        "interpretation": "Cross-method raster discrepancy; NASA slope estimator not specified in product README; not independent ground truth"
+      }
+    },
+    {
+      "id": "A12_NASA_raw_ephemeris_copy",
+      "status": "passed",
+      "details": {
+        "request_count": 16,
+        "scalar_angles_compared": 16160,
+        "max_abs_difference_deg": 0.0,
+        "independent_ephemeris_validation": false
+      }
+    },
+    {
+      "id": "A13_NASA_120_missions_independent_counts",
+      "status": "passed",
+      "details": {
+        "scenarios": 120,
+        "selected_intervals_per_mission": 168,
+        "duration_range_hours": [
+          168.0,
+          168.0
+        ]
+      }
+    },
+    {
+      "id": "A14_NASA_MCDA_constraints_argmax",
+      "status": "passed",
+      "details": {
+        "scenarios": 120,
+        "feasible": 19,
+        "rejected": 101,
+        "best": {
+          "site_id": "SITE04_R1641_C86",
+          "landing_time_utc": "2026-11-21T00:00:00Z",
+          "mission_hours": "168.0",
+          "sun_ratio_pct": "100.0",
+          "earth_ratio_pct": "100.0",
+          "both_ratio_pct": "100.0",
+          "max_dark_hours": "0.0",
+          "max_comm_gap_hours": "0.0",
+          "slope_deg": "3.1314127445220947",
+          "tri_value": "0.12924312055110931",
+          "mcda_score": "0.967393441349268",
+          "feasible": "1",
+          "rejection_reasons": "[]"
+        },
+        "best_decimal_score": "0.96739344134926795990"
+      }
+    },
+    {
+      "id": "A15_convergence_and_scope",
+      "status": "passed",
+      "details": {
+        "directions": 5760,
+        "convergence_rows": 40320,
+        "last_two_changes_max_deg": 0.0,
+        "strict_all_unknown": true,
+        "conditional_label_preserved": true
+      }
+    },
+    {
+      "id": "A16_NASA_stencils_and_true_north",
+      "status": "passed",
+      "details": [
+        {
+          "site_id": "SITE04_R1641_C86",
+          "center_slope_expected_deg": 0.6025153280660291,
+          "center_slope_stored_deg": 0.6025153398513794,
+          "aspect_expected_deg": 182.38999465773185,
+          "aspect_stored_deg": 182.38999938964844,
+          "TRI_expected_m": 0.12924312154149556,
+          "TRI_stored_m": 0.12924312055110931
+        },
+        {
+          "site_id": "SITE04_R2851_C966",
+          "center_slope_expected_deg": 0.9483139318120074,
+          "center_slope_stored_deg": 0.9483139514923096,
+          "aspect_expected_deg": 207.7435107016819,
+          "aspect_stored_deg": 207.74351501464844,
+          "TRI_expected_m": 0.21427168544759956,
+          "TRI_stored_m": 0.214271679520607
+        },
+        {
+          "site_id": "SITE04_R2646_C386",
+          "center_slope_expected_deg": 0.8801279294305502,
+          "center_slope_stored_deg": 0.8801279067993164,
+          "aspect_expected_deg": 126.34763117165889,
+          "aspect_stored_deg": 126.3476333618164,
+          "TRI_expected_m": 0.2231605907980091,
+          "TRI_stored_m": 0.22316059470176697
+        },
+        {
+          "site_id": "SITE04_R1296_C3136",
+          "center_slope_expected_deg": 1.1452389186882375,
+          "center_slope_stored_deg": 1.1452388763427734,
+          "aspect_expected_deg": 338.3482727924087,
+          "aspect_stored_deg": 338.3482666015625,
+          "TRI_expected_m": 0.2541386640996654,
+          "TRI_stored_m": 0.25413867831230164
+        },
+        {
+          "site_id": "SITE04_R946_C91",
+          "center_slope_expected_deg": 0.9603991858382448,
+          "center_slope_stored_deg": 0.9603992104530334,
+          "aspect_expected_deg": 26.053158973239793,
+          "aspect_stored_deg": 26.053159713745117,
+          "TRI_expected_m": 0.37067409176584315,
+          "TRI_stored_m": 0.37067410349845886
+        },
+        {
+          "site_id": "SITE04_R1426_C321",
+          "center_slope_expected_deg": 0.4480101496447214,
+          "center_slope_stored_deg": 0.4480101466178894,
+          "aspect_expected_deg": 95.28078942224195,
+          "aspect_stored_deg": 95.28079223632812,
+          "TRI_expected_m": 0.0953469753451268,
+          "TRI_stored_m": 0.09534697234630585
+        },
+        {
+          "site_id": "SITE04_R3161_C611",
+          "center_slope_expected_deg": 2.405346436716698,
+          "center_slope_stored_deg": 2.405346393585205,
+          "aspect_expected_deg": 86.87632176663308,
+          "aspect_stored_deg": 86.8763198852539,
+          "TRI_expected_m": 0.5457212539315701,
+          "TRI_stored_m": 0.5457212328910828
+        },
+        {
+          "site_id": "SITE04_R2596_C951",
+          "center_slope_expected_deg": 1.1983092985880766,
+          "center_slope_stored_deg": 1.198309302330017,
+          "aspect_expected_deg": 122.7526560274309,
+          "aspect_stored_deg": 122.75265502929688,
+          "TRI_expected_m": 0.25775203573790156,
+          "TRI_stored_m": 0.25775203108787537
+        }
+      ]
+    },
+    {
+      "id": "A17_NASA_whole_slope_MAE",
+      "status": "passed",
+      "details": {
+        "pixel_count": 10227204,
+        "mae_recomputed_from_saved_float32_deg": 0.25300150297394275,
+        "mae_recorded_float64_deg": 0.2530015030086904,
+        "rmse_recomputed_deg": 0.4654792149231787
+      }
+    },
+    {
+      "id": "A18_incidence_reference_only",
+      "status": "passed",
+      "details": {
+        "production_implemented": false,
+        "hand_cases": [
+          {
+            "beta_deg": 0,
+            "delta_az_deg": 0,
+            "sun_el_deg": 30,
+            "expected_incidence_deg": 60
+          },
+          {
+            "beta_deg": 20,
+            "delta_az_deg": 0,
+            "sun_el_deg": 30,
+            "expected_incidence_deg": 40
+          },
+          {
+            "beta_deg": 20,
+            "delta_az_deg": 180,
+            "sun_el_deg": 30,
+            "expected_incidence_deg": 80
+          }
+        ]
+      }
+    },
+    {
+      "id": "A19_NASA_height_MAE_independent",
+      "status": "passed",
+      "details": {
+        "sample_count": 25600,
+        "mae_recomputed_m": 0.5196054942471665,
+        "mae_recorded_m": 0.5196054942471665,
+        "independent_ground_truth": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "I01",
+      "status": "confirmed_defect",
+      "function": "classify_direction",
+      "input": "tolerance_deg=NaN",
+      "observed": [
+        true,
+        "converged_with_explicit_terrain_ceiling_assumption",
+        -1.3887672009288499
+      ],
+      "expected": "Reject non-finite tolerance or retain unknown",
+      "current_saved_results_affected": "Not demonstrated: actual pipeline uses finite 0.01"
+    },
+    {
+      "id": "I02",
+      "status": "confirmed_metadata_contract_defect",
+      "function": "phase3.evaluate_outputs",
+      "hypothetical_manifest_weights": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "score_implied_by_hypothetical_manifest": 1.0,
+      "actual_score_using_hardcoded_defaults": 0.967393441349268,
+      "current_saved_results_affected": "No: recorded criteria currently equal DEMO_CRITERIA",
+      "filesystem_writes_in_reproduction": false
+    },
+    {
+      "id": "I03",
+      "status": "confirmed_static_metadata_defect",
+      "function": "phase3.run_phase3",
+      "issue": "Assumption text hardcodes 0.5 deg although CLI accepts other azimuth_step_deg",
+      "current_saved_results_affected": "No: current azimuth_step_deg is 0.5"
+    }
+  ],
+  "existing_pytest": {
+    "returncode": 0,
+    "stdout": "........................................................................ [ 65%]\n......................................                                   [100%]\n110 passed in 3.44s\n",
+    "stderr": ""
+  },
+  "preservation": {
+    "existing_files_checked": 1822,
+    "unchanged": true,
+    "changed_existing_paths": [],
+    "baseline_aggregate_sha256": "64f7683b0b58a5ba86099c611c70410c62b03e9a83d3cb472558a1c8e14cb17d",
+    "final_aggregate_sha256": "64f7683b0b58a5ba86099c611c70410c62b03e9a83d3cb472558a1c8e14cb17d"
+  },
+  "source_locations": {
+    "lunar_model\\astronomy.py": {
+      "load_ephemeris": 8
+    },
+    "lunar_model\\candidates.py": {
+      "search_candidates": 11
+    },
+    "lunar_model\\config.py": {
+      "Criterion": 8,
+      "Constraints": 27,
+      "validate_criteria": 55
+    },
+    "lunar_model\\horizons.py": {
+      "HorizonsError": 22,
+      "request_parameters": 26,
+      "parse_response": 54,
+      "query": 113,
+      "fetch_ephemeris": 148
+    },
+    "lunar_model\\io.py": {
+      "read_table": 13,
+      "write_table": 23,
+      "load_manifest": 43
+    },
+    "lunar_model\\metrics.py": {
+      "longest_gap": 9,
+      "summarize": 22
+    },
+    "lunar_model\\multiscale_horizon.py": {
+      "classify_direction": 9,
+      "sample_nested": 40,
+      "multiscale_profile": 62
+    },
+    "lunar_model\\optimization.py": {
+      "rejection_reasons": 9,
+      "evaluate_candidates": 30
+    },
+    "lunar_model\\phase2.py": {
+      "dump_json": 35,
+      "write_auxiliary": 41,
+      "locate_inputs": 49,
+      "choose_sites": 63,
+      "comparison": 110,
+      "run_phase2": 122,
+      "main": 265
+    },
+    "lunar_model\\phase3.py": {
+      "protected_output": 26,
+      "checksum": 36,
+      "overlap_statistics": 42,
+      "evaluate_outputs": 58,
+      "run_phase3": 92,
+      "main": 226
+    },
+    "lunar_model\\pipeline.py": {
+      "run_demo": 20,
+      "evaluate_real": 74
+    },
+    "lunar_model\\range_cache.py": {
+      "RangeCache": 14
+    },
+    "lunar_model\\raster.py": {
+      "lunar_crs": 12,
+      "inspect_raster": 25,
+      "read_dem": 70,
+      "horn_riley": 82,
+      "terrain_layers": 101,
+      "save_layer": 130,
+      "bilinear": 140,
+      "spherical_elevation": 155,
+      "horizon_profile": 165,
+      "prepare_lroc": 207
+    },
+    "lunar_model\\schemas.py": {
+      "Column": 14,
+      "convert": 74,
+      "validate_rows": 113
+    },
+    "lunar_model\\scoring.py": {
+      "normalize": 8,
+      "weighted_score": 19
+    },
+    "lunar_model\\terrain.py": {
+      "load_terrain": 8
+    },
+    "lunar_model\\timebase.py": {
+      "parse_utc": 7,
+      "format_utc": 18,
+      "interval_starts": 24
+    },
+    "lunar_model\\validation.py": {
+      "validate_real_provenance": 7,
+      "validate_bundle": 40
+    },
+    "lunar_model\\visibility.py": {
+      "horizon_at": 9,
+      "compute_visibility": 35
+    },
+    "lunar_model\\wide_dem.py": {
+      "probe_remote": 24,
+      "cache_window": 52
+    },
+    "lunar_model\\__init__.py": {},
+    "tests\\test_model.py": {
+      "visibility": 29,
+      "profile": 38,
+      "test_reject_non_utc": 45,
+      "test_utc_roundtrip_and_partial_interval": 50,
+      "test_invalid_grid": 57,
+      "test_extremes_and_edge_gaps": 64,
+      "test_last_sample_ignored_and_final_partial_interval": 73,
+      "test_both_and_comm_gap_are_independent": 82,
+      "test_missing_unknown_block_metrics": 90,
+      "test_wrong_grid_and_duplicate_rejected": 95,
+      "test_strict_horizon_comparison": 106,
+      "test_periodic_interpolation_and_unknown_sector": 115,
+      "test_unknown_propagates_to_visibility": 128,
+      "test_normalization_and_clamp": 135,
+      "test_weights_and_fixed_anchors": 147,
+      "test_filter_before_ranking_no_feasible_and_boundaries": 164,
+      "test_invalid_site_values": 179,
+      "test_flat_aspect_nullable_and_extra_columns_rejected": 186,
+      "test_manifest_rejects_invalid_contract": 199,
+      "test_csv_roundtrip_empty_header_and_unknown": 208,
+      "test_bundle_foreign_key_observer_and_grid": 220,
+      "test_demo_end_to_end": 236,
+      "test_multiple_landings_no_feasible_and_missing_sample": 251,
+      "test_unknown_bundle_blocks_pipeline": 264
+    },
+    "tests\\test_phase2.py": {
+      "profile": 28,
+      "archived": 35,
+      "test_reject_missing_earth_and_other_body_crs": 40,
+      "test_lunar_roundtrip_and_radius": 45,
+      "test_read_geotiff_mask_scale_units_and_checksum": 55,
+      "test_polar_bbox_includes_interior_pole": 74,
+      "test_horn_riley_flat_and_edges": 85,
+      "test_horn_riley_inclined_plane_hand_calculation": 94,
+      "test_horn_nodata_dilates_neighborhood": 104,
+      "test_aspect_grid_convergence_true_north": 113,
+      "test_bilinear_does_not_bridge_nodata_or_edges": 123,
+      "test_curved_horizon_uniform_sphere_hand_calculation": 131,
+      "test_curved_obstacle_hand_calculation": 137,
+      "test_horizon_local_evidence_does_not_certify_far_field": 144,
+      "test_horizon_profile_known_ridge_angle": 159,
+      "test_candidate_footprint_uses_valid_dem_and_max_slope": 172,
+      "test_horizon_invalid_config": 189,
+      "test_derived_raster_roundtrip_and_lroc_crop_preserve_original": 194,
+      "test_slope_comparison_hand_mae_and_missing": 210,
+      "test_missing_files_and_actual_location_search": 219,
+      "test_horizons_request_height_m_to_km_east_longitude": 227,
+      "test_actual_archived_horizons_parser": 241,
+      "test_horizons_rejects_wrong_frame_body_units_or_response": 252,
+      "test_horizons_missing_sample_and_nan": 258,
+      "test_horizons_wrong_observer_and_unsupported_version": 273,
+      "test_horizons_cache_offline_no_repeat_and_timeout": 282,
+      "test_horizons_error_invalid_json_payload_and_corrupt_cache": 300,
+      "test_real_pipeline_existing_math_and_unknown_gating": 310,
+      "test_real_pipeline_rejects_missing_provenance": 328
+    },
+    "tests\\test_phase3.py": {
+      "profile": 26,
+      "fixture_data": 31,
+      "test_deterministic_candidates_footprints_spacing_and_thresholds": 36,
+      "test_no_candidates_no_threshold_relaxation": 52,
+      "test_candidates_low_tri_quantile_excludes_rougher_region": 62,
+      "test_convergence_does_not_imply_unseen_terrain_is_flat": 78,
+      "test_explicit_ceiling_geometric_bound_and_monotonicity": 84,
+      "test_missing_maximum_keeps_unknown": 95,
+      "test_nested_priority_nodata_not_replaced_by_coarse_and_outside_fallback": 100,
+      "test_multiscale_profile_uniform_surface_radii_and_unknown_default": 112,
+      "test_multiscale_new_distant_ridge_prevents_convergence": 128,
+      "Response": 141,
+      "server_fixture": 149,
+      "test_range_cache_exact_bytes_offline_and_hash_validation": 163,
+      "test_range_cache_retries_short_read_and_budget": 177,
+      "test_range_cache_rejects_full_download_and_source_change": 190,
+      "test_range_proxy_head_and_single_range_only": 197,
+      "test_cog_subset_native_and_overview_cache": 207,
+      "test_overlap_statistics_no_automatic_datum_correction": 239,
+      "test_phase3_protects_original_data_and_prior_outputs": 247,
+      "test_phase3_ceiling_cannot_be_passed_as_unconditional_nasa_result": 252,
+      "test_phase3_end_to_end_strict_and_conditional_remain_separate": 265
+    }
+  }
+}

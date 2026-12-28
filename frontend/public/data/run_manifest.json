@@ -1,0 +1,998 @@
+{
+  "schema_version": "1.0",
+  "data_label": "REAL",
+  "body": "Moon",
+  "reference_frame": "MOON_ME_DE421",
+  "vertical_datum": "Radial height m above sphere R=1737400 m",
+  "reference_radius_m": 1737400.0,
+  "source": "NASA LOLA + LROC + JPL Horizons; no synthetic ephemeris",
+  "documentation": [
+    "https://pgda.gsfc.nasa.gov/products/78",
+    "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/README",
+    "https://svs.gsfc.nasa.gov/4720/",
+    "https://ssd.jpl.nasa.gov/horizons/manual.html",
+    "https://ssd-api.jpl.nasa.gov/doc/horizons.html"
+  ],
+  "created_at_utc": "2026-11-12T16:35:26.894579Z",
+  "longitude_convention": "east_positive_-180_180",
+  "latitude_type": "planetocentric",
+  "units": {
+    "angle": "deg",
+    "length": "m",
+    "duration": "h",
+    "time": "UTC"
+  },
+  "raster_metadata": {
+    "dem": {
+      "path": "E:\\NASA\\data\\raw\\lola\\Site04_final_adj_5mpp_surf.tif",
+      "sha256": "38ff70dbdf2f066c2cfa94a646c3a59d653ce7f6b4528b15fc1b43ee397ce758",
+      "size_bytes": 40980806,
+      "crs_wkt": "PROJCRS[\"unnamed\",BASEGEOGCRS[\"unnamed ellipse\",DATUM[\"unknown\",ELLIPSOID[\"unnamed\",1737400,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]],CONVERSION[\"unnamed\",METHOD[\"Polar Stereographic (variant B)\",ID[\"EPSG\",9829]],PARAMETER[\"Latitude of standard parallel\",-90,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8832]],PARAMETER[\"Longitude of origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8833]],PARAMETER[\"False easting\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"easting\",north,ORDER[1],LENGTHUNIT[\"metre\",1]],AXIS[\"northing\",north,ORDER[2],LENGTHUNIT[\"metre\",1]]]",
+      "crs_projjson": {
+        "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+        "type": "ProjectedCRS",
+        "name": "unnamed",
+        "base_crs": {
+          "type": "GeographicCRS",
+          "name": "unnamed ellipse",
+          "datum": {
+            "type": "GeodeticReferenceFrame",
+            "name": "unknown",
+            "ellipsoid": {
+              "name": "unnamed",
+              "radius": 1737400
+            }
+          },
+          "coordinate_system": {
+            "subtype": "ellipsoidal",
+            "axis": [
+              {
+                "name": "Longitude",
+                "abbreviation": "lon",
+                "direction": "east",
+                "unit": "degree"
+              },
+              {
+                "name": "Latitude",
+                "abbreviation": "lat",
+                "direction": "north",
+                "unit": "degree"
+              }
+            ]
+          }
+        },
+        "conversion": {
+          "name": "unnamed",
+          "method": {
+            "name": "Polar Stereographic (variant B)",
+            "id": {
+              "authority": "EPSG",
+              "code": 9829
+            }
+          },
+          "parameters": [
+            {
+              "name": "Latitude of standard parallel",
+              "value": -90,
+              "unit": "degree",
+              "id": {
+                "authority": "EPSG",
+                "code": 8832
+              }
+            },
+            {
+              "name": "Longitude of origin",
+              "value": 0,
+              "unit": "degree",
+              "id": {
+                "authority": "EPSG",
+                "code": 8833
+              }
+            },
+            {
+              "name": "False easting",
+              "value": 0,
+              "unit": "metre",
+              "id": {
+                "authority": "EPSG",
+                "code": 8806
+              }
+            },
+            {
+              "name": "False northing",
+              "value": 0,
+              "unit": "metre",
+              "id": {
+                "authority": "EPSG",
+                "code": 8807
+              }
+            }
+          ]
+        },
+        "coordinate_system": {
+          "subtype": "Cartesian",
+          "axis": [
+            {
+              "name": "Easting",
+              "abbreviation": "",
+              "direction": "north",
+              "unit": "metre"
+            },
+            {
+              "name": "Northing",
+              "abbreviation": "",
+              "direction": "north",
+              "unit": "metre"
+            }
+          ]
+        }
+      },
+      "reference_radius_m": 1737400.0,
+      "width": 3200,
+      "height": 3200,
+      "count": 1,
+      "dtype": [
+        "float32"
+      ],
+      "resolution_m": [
+        5.0,
+        5.0
+      ],
+      "transform": [
+        5.0,
+        0.0,
+        -9000.0,
+        0.0,
+        -5.0,
+        1000.0
+      ],
+      "bounds_m": [
+        -9000.0,
+        -15000.0,
+        7000.0,
+        1000.0
+      ],
+      "edge_lonlat_bounds_deg": [
+        -179.7612689669011,
+        -89.96702211469123,
+        180.0,
+        -89.42312746886455
+      ],
+      "includes_south_pole": true,
+      "lonlat_bounds_deg": [
+        -180.0,
+        -90.0,
+        180.0,
+        -89.42312746886455
+      ],
+      "nodata": "nan",
+      "band_units": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "tags": {
+        "NC_GLOBAL#Conventions": "COARDS, CF-1.5",
+        "NC_GLOBAL#GMT_version": "5.4.5 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd -bi3 -I5 -R-9.00000000000e+03/7.00000000000e+03/-1.50000000000e+04/1.00000000000e+03 -Gtest.grd -r",
+        "NC_GLOBAL#node_offset": "1",
+        "x#actual_range": "{-9000,7000}",
+        "x#long_name": "x",
+        "y#actual_range": "{-15000,1000}",
+        "y#long_name": "y",
+        "z#actual_range": "{-2847.877197265625,1805.072631835938}",
+        "z#long_name": "z",
+        "z#_FillValue": "nan",
+        "AREA_OR_POINT": "Area"
+      },
+      "band_tags": {
+        "actual_range": "{-2847.877197265625,1805.072631835938}",
+        "long_name": "z",
+        "NETCDF_VARNAME": "z",
+        "_FillValue": "nan"
+      },
+      "valid_pixels": 10240000,
+      "valid_fraction": 1.0,
+      "value_range": [
+        -2847.877197265625,
+        1805.0726318359375
+      ],
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site04/Site04_final_adj_5mpp_surf.tif",
+      "download_time_utc": null,
+      "product_version": "Không có version tag; nhận dạng bằng tên và SHA-256",
+      "interpreted_value_unit": "m radial height above 1737400 m sphere"
+    },
+    "slope": {
+      "path": "E:\\NASA\\data\\raw\\lola\\Site04_final_adj_5mpp_slp.tif",
+      "sha256": "ec3cfa184b114d95aff498e7452764a8569737ae829e7ff3efd38d5187182579",
+      "size_bytes": 40980772,
+      "crs_wkt": "PROJCRS[\"unnamed\",BASEGEOGCRS[\"unnamed ellipse\",DATUM[\"unknown\",ELLIPSOID[\"unnamed\",1737400,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]],CONVERSION[\"unnamed\",METHOD[\"Polar Stereographic (variant B)\",ID[\"EPSG\",9829]],PARAMETER[\"Latitude of standard parallel\",-90,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8832]],PARAMETER[\"Longitude of origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8833]],PARAMETER[\"False easting\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"easting\",north,ORDER[1],LENGTHUNIT[\"metre\",1]],AXIS[\"northing\",north,ORDER[2],LENGTHUNIT[\"metre\",1]]]",
+      "crs_projjson": {
+        "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+        "type": "ProjectedCRS",
+        "name": "unnamed",
+        "base_crs": {
+          "type": "GeographicCRS",
+          "name": "unnamed ellipse",
+          "datum": {
+            "type": "GeodeticReferenceFrame",
+            "name": "unknown",
+            "ellipsoid": {
+              "name": "unnamed",
+              "radius": 1737400
+            }
+          },
+          "coordinate_system": {
+            "subtype": "ellipsoidal",
+            "axis": [
+              {
+                "name": "Longitude",
+                "abbreviation": "lon",
+                "direction": "east",
+                "unit": "degree"
+              },
+              {
+                "name": "Latitude",
+                "abbreviation": "lat",
+                "direction": "north",
+                "unit": "degree"
+              }
+            ]
+          }
+        },
+        "conversion": {
+          "name": "unnamed",
+          "method": {
+            "name": "Polar Stereographic (variant B)",
+            "id": {
+              "authority": "EPSG",
+              "code": 9829
+            }
+          },
+          "parameters": [
+            {
+              "name": "Latitude of standard parallel",
+              "value": -90,
+              "unit": "degree",
+              "id": {
+                "authority": "EPSG",
+                "code": 8832
+              }
+            },
+            {
+              "name": "Longitude of origin",
+              "value": 0,
+              "unit": "degree",
+              "id": {
+                "authority": "EPSG",
+                "code": 8833
+              }
+            },
+            {
+              "name": "False easting",
+              "value": 0,
+              "unit": "metre",
+              "id": {
+                "authority": "EPSG",
+                "code": 8806
+              }
+            },
+            {
+              "name": "False northing",
+              "value": 0,
+              "unit": "metre",
+              "id": {
+                "authority": "EPSG",
+                "code": 8807
+              }
+            }
+          ]
+        },
+        "coordinate_system": {
+          "subtype": "Cartesian",
+          "axis": [
+            {
+              "name": "Easting",
+              "abbreviation": "",
+              "direction": "north",
+              "unit": "metre"
+            },
+            {
+              "name": "Northing",
+              "abbreviation": "",
+              "direction": "north",
+              "unit": "metre"
+            }
+          ]
+        }
+      },
+      "reference_radius_m": 1737400.0,
+      "width": 3200,
+      "height": 3200,
+      "count": 1,
+      "dtype": [
+        "float32"
+      ],
+      "resolution_m": [
+        5.0,
+        5.0
+      ],
+      "transform": [
+        5.0,
+        0.0,
+        -9000.0,
+        0.0,
+        -5.0,
+        1000.0
+      ],
+      "bounds_m": [
+        -9000.0,
+        -15000.0,
+        7000.0,
+        1000.0
+      ],
+      "edge_lonlat_bounds_deg": [
+        -179.7612689669011,
+        -89.96702211469123,
+        180.0,
+        -89.42312746886455
+      ],
+      "includes_south_pole": true,
+      "lonlat_bounds_deg": [
+        -180.0,
+        -90.0,
+        180.0,
+        -89.42312746886455
+      ],
+      "nodata": "nan",
+      "band_units": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "tags": {
+        "NC_GLOBAL#Conventions": "COARDS, CF-1.5",
+        "NC_GLOBAL#GMT_version": "5.4.5 [64-bit]",
+        "NC_GLOBAL#history": "xyz2grd -bi3 -I5 -R-9.00000000000e+03/7.00000000000e+03/-1.50000000000e+04/1.00000000000e+03 -Gtest.grd -r",
+        "NC_GLOBAL#node_offset": "1",
+        "x#actual_range": "{-9000,7000}",
+        "x#long_name": "x",
+        "y#actual_range": "{-15000,1000}",
+        "y#long_name": "y",
+        "z#actual_range": "{0,69.64722442626953}",
+        "z#long_name": "z",
+        "z#_FillValue": "nan",
+        "AREA_OR_POINT": "Area"
+      },
+      "band_tags": {
+        "actual_range": "{0,69.64722442626953}",
+        "long_name": "z",
+        "NETCDF_VARNAME": "z",
+        "_FillValue": "nan"
+      },
+      "valid_pixels": 10240000,
+      "valid_fraction": 1.0,
+      "value_range": [
+        0.0,
+        69.64722442626953
+      ],
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/Site04/Site04_final_adj_5mpp_slp.tif",
+      "download_time_utc": null,
+      "product_version": "Không có version tag; nhận dạng bằng tên và SHA-256",
+      "interpreted_value_unit": "degree (NASA product README)"
+    },
+    "lroc": {
+      "path": "E:\\NASA\\data\\raw\\lroc\\WAC_ROI_SOUTH_SUMMER_128P.TIF",
+      "sha256": "cb04d5b913ea496cfd66cc2b78c96bdae1eef99d90eb8ccb876ff09a82dd2348",
+      "size_bytes": 147745512,
+      "crs_wkt": "PROJCRS[\"POLAR_STEREOGRAPHIC MOON\",BASEGEOGCRS[\"GCS_MOON\",DATUM[\"D_MOON\",ELLIPSOID[\"MOON_polarRadius\",1737400,0,LENGTHUNIT[\"metre\",1,ID[\"EPSG\",9001]]]],PRIMEM[\"Reference_Meridian\",0,ANGLEUNIT[\"degree\",0.0174532925199433,ID[\"EPSG\",9122]]]],CONVERSION[\"unnamed\",METHOD[\"Polar Stereographic (variant B)\",ID[\"EPSG\",9829]],PARAMETER[\"Latitude of standard parallel\",-90,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8832]],PARAMETER[\"Longitude of origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8833]],PARAMETER[\"False easting\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"easting\",north,ORDER[1],LENGTHUNIT[\"metre\",1]],AXIS[\"northing\",north,ORDER[2],LENGTHUNIT[\"metre\",1]]]",
+      "crs_projjson": {
+        "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+        "type": "ProjectedCRS",
+        "name": "POLAR_STEREOGRAPHIC MOON",
+        "base_crs": {
+          "type": "GeographicCRS",
+          "name": "GCS_MOON",
+          "datum": {
+            "type": "GeodeticReferenceFrame",
+            "name": "D_MOON",
+            "ellipsoid": {
+              "name": "MOON_polarRadius",
+              "radius": 1737400
+            },
+            "prime_meridian": {
+              "name": "Reference_Meridian",
+              "longitude": 0
+            }
+          },
+          "coordinate_system": {
+            "subtype": "ellipsoidal",
+            "axis": [
+              {
+                "name": "Longitude",
+                "abbreviation": "lon",
+                "direction": "east",
+                "unit": "degree"
+              },
+              {
+                "name": "Latitude",
+                "abbreviation": "lat",
+                "direction": "north",
+                "unit": "degree"
+              }
+            ]
+          }
+        },
+        "conversion": {
+          "name": "unnamed",
+          "method": {
+            "name": "Polar Stereographic (variant B)",
+            "id": {
+              "authority": "EPSG",
+              "code": 9829
+            }
+          },
+          "parameters": [
+            {
+              "name": "Latitude of standard parallel",
+              "value": -90,
+              "unit": "degree",
+              "id": {
+                "authority": "EPSG",
+                "code": 8832
+              }
+            },
+            {
+              "name": "Longitude of origin",
+              "value": 0,
+              "unit": "degree",
+              "id": {
+                "authority": "EPSG",
+                "code": 8833
+              }
+            },
+            {
+              "name": "False easting",
+              "value": 0,
+              "unit": "metre",
+              "id": {
+                "authority": "EPSG",
+                "code": 8806
+              }
+            },
+            {
+              "name": "False northing",
+              "value": 0,
+              "unit": "metre",
+              "id": {
+                "authority": "EPSG",
+                "code": 8807
+              }
+            }
+          ]
+        },
+        "coordinate_system": {
+          "subtype": "Cartesian",
+          "axis": [
+            {
+              "name": "Easting",
+              "abbreviation": "",
+              "direction": "north",
+              "unit": "metre"
+            },
+            {
+              "name": "Northing",
+              "abbreviation": "",
+              "direction": "north",
+              "unit": "metre"
+            }
+          ]
+        }
+      },
+      "reference_radius_m": 1737400.0,
+      "width": 12151,
+      "height": 12151,
+      "count": 1,
+      "dtype": [
+        "uint8"
+      ],
+      "resolution_m": [
+        236.90117518866,
+        236.90117518866
+      ],
+      "transform": [
+        236.90117518866,
+        0.0,
+        -1439293.0898587038,
+        0.0,
+        -236.90117518866,
+        1439293.0898587038
+      ],
+      "bounds_m": [
+        -1439293.0898587038,
+        -1439293.0898587038,
+        1439293.0898587038,
+        1439293.0898587038
+      ],
+      "edge_lonlat_bounds_deg": [
+        -179.55238582913947,
+        -45.00045591102998,
+        180.0,
+        -29.27817558580319
+      ],
+      "includes_south_pole": true,
+      "lonlat_bounds_deg": [
+        -180.0,
+        -90.0,
+        180.0,
+        -29.27817558580319
+      ],
+      "nodata": null,
+      "band_units": [
+        null
+      ],
+      "scales": [
+        1.0
+      ],
+      "offsets": [
+        0.0
+      ],
+      "tags": {
+        "DATA_SET_ID": "\"LRO-L-LROC-5-RDR-V1.0\"",
+        "INSTRUMENT_ID": "\"LROC\"",
+        "INSTRUMENT_NAME": "\"LUNAR RECONNAISSANCE ORBITER CAMERA\"",
+        "PRODUCER_INSTITUTION_NAME": "\"ARIZONA STATE UNIVERSITY\"",
+        "PRODUCT_CREATION_TIME": "2015-06-09T05:19:25",
+        "PRODUCT_ID": "\"WAC_ROI_SOUTH_SUMMER_128P\"",
+        "PRODUCT_TYPE": "\"RDR\"",
+        "TARGET_NAME": "MOON",
+        "AREA_OR_POINT": "Area"
+      },
+      "band_tags": {},
+      "valid_pixels": 147646801,
+      "valid_fraction": 1.0,
+      "value_range": [
+        1.0,
+        255.0
+      ],
+      "source_url": "https://data.lroc.im-ldi.com/lroc/view_rdr_product/WAC_ROI_SOUTH_SUMMER_128P",
+      "download_time_utc": null,
+      "product_version": "Không có version tag; nhận dạng bằng tên và SHA-256",
+      "interpreted_value_unit": "8-bit browse DN, display only; not calibrated radiance"
+    }
+  },
+  "lroc_overlay": {
+    "path": "E:\\NASA\\data\\processed\\site04_real\\lroc_on_dem.tif",
+    "action": "crop_align_to_dem",
+    "reprojected": false,
+    "native_resolution_m": [
+      236.90117518866,
+      236.90117518866
+    ],
+    "valid_fraction": 1.0,
+    "warning": "Display only; no independent image-to-DEM frame/coregistration validation"
+  },
+  "tri_method": "Riley",
+  "tri_window_cells": 3,
+  "resolution_m": 5.0,
+  "footprint": {
+    "radius_m": 50,
+    "slope_aggregation": "max",
+    "tri_aggregation": "center"
+  },
+  "horizon": {
+    "method": "body_fixed_3d",
+    "observer_height_m": 2,
+    "search_radius_m": 285000,
+    "azimuth_step_deg": 0.5,
+    "distance_step_m": 5,
+    "far_field_certified": false,
+    "convergence_radii_m": [
+      50000,
+      100000,
+      150000,
+      200000,
+      250000,
+      275000,
+      285000
+    ],
+    "convergence_tolerance_deg": 0.01,
+    "terrain_ceiling_m": 12000.0,
+    "distance_steps_m": [
+      5,
+      20,
+      80
+    ],
+    "certification_scope": "sampled_surface_converged_under_explicit_ceiling"
+  },
+  "time_coverage_utc": [
+    "2026-11-12T00:00:00Z",
+    "2026-12-03T00:00:00Z"
+  ],
+  "mission_hours": 168,
+  "step_hours": 1,
+  "landing_times_utc": [
+    "2026-11-12T00:00:00Z",
+    "2026-11-13T00:00:00Z",
+    "2026-11-14T00:00:00Z",
+    "2026-11-15T00:00:00Z",
+    "2026-11-16T00:00:00Z",
+    "2026-11-17T00:00:00Z",
+    "2026-11-18T00:00:00Z",
+    "2026-11-19T00:00:00Z",
+    "2026-11-20T00:00:00Z",
+    "2026-11-21T00:00:00Z",
+    "2026-11-22T00:00:00Z",
+    "2026-11-23T00:00:00Z",
+    "2026-11-24T00:00:00Z",
+    "2026-11-25T00:00:00Z",
+    "2026-11-26T00:00:00Z"
+  ],
+  "criteria": [
+    {
+      "name": "sun_ratio_pct",
+      "weight": 0.35,
+      "lower": 0,
+      "upper": 100,
+      "benefit": true
+    },
+    {
+      "name": "earth_ratio_pct",
+      "weight": 0.35,
+      "lower": 0,
+      "upper": 100,
+      "benefit": true
+    },
+    {
+      "name": "slope_deg",
+      "weight": 0.2,
+      "lower": 0,
+      "upper": 20,
+      "benefit": false
+    },
+    {
+      "name": "tri_value",
+      "weight": 0.1,
+      "lower": 0,
+      "upper": 10,
+      "benefit": false
+    }
+  ],
+  "constraints": {
+    "min_sun_ratio_pct": 50,
+    "min_earth_ratio_pct": 50,
+    "max_slope_deg": 10,
+    "max_tri_value": 8,
+    "max_dark_hours": 48,
+    "max_comm_gap_hours": 48
+  },
+  "thresholds_notice": "Các ngưỡng và trọng số chỉ minh họa, không là tiêu chuẩn NASA",
+  "interval_convention": "[t_i,min(t_i+step,end))",
+  "files": {
+    "sites": "sites.csv",
+    "horizon": "horizon.csv",
+    "ephemeris": "ephemeris.csv"
+  },
+  "warnings": [
+    "CONDITIONAL RESULTS: assumed global terrain ceiling 12000 m",
+    "COG overview resampling unknown; coarse surface and sampled azimuths can miss narrow obstructions",
+    "Small TRI may reflect interpolation; count/error rasters not supplied",
+    "No landing safety certification; no independent SPICE frame validation"
+  ],
+  "horizons": {
+    "status": "success",
+    "endpoint": "https://ssd.jpl.nasa.gov/api/horizons.api",
+    "provenance": [
+      {
+        "site_id": "SITE04_R1641_C86",
+        "target": 10,
+        "cache_key": "6787f9fd5213eade789fb685ae680bb42d614130d7f211b65bf772de0e9571a7",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\6787f9fd5213eade789fb685ae680bb42d614130d7f211b65bf772de0e9571a7.json"
+      },
+      {
+        "site_id": "SITE04_R1641_C86",
+        "target": 399,
+        "cache_key": "3188bb6b15c1e8a88ef7a3f3cc8f9c5b046b9d037f063a75eb4406e91c02fdcc",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\3188bb6b15c1e8a88ef7a3f3cc8f9c5b046b9d037f063a75eb4406e91c02fdcc.json"
+      },
+      {
+        "site_id": "SITE04_R2851_C966",
+        "target": 10,
+        "cache_key": "4e236e00d43d2f3b164b6aed2b8e0641c4cdcbb9bb6fd6506515b23d0359e640",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\4e236e00d43d2f3b164b6aed2b8e0641c4cdcbb9bb6fd6506515b23d0359e640.json"
+      },
+      {
+        "site_id": "SITE04_R2851_C966",
+        "target": 399,
+        "cache_key": "00e004a1f0bcf1de111feeaa088cc910de9826a0a2b9e3a317d3000857fb9d5e",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\00e004a1f0bcf1de111feeaa088cc910de9826a0a2b9e3a317d3000857fb9d5e.json"
+      },
+      {
+        "site_id": "SITE04_R2646_C386",
+        "target": 10,
+        "cache_key": "4f5431f77fc15b69f164f1efed9cdc78ec1290b979662c41bcb3da5ecddab766",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\4f5431f77fc15b69f164f1efed9cdc78ec1290b979662c41bcb3da5ecddab766.json"
+      },
+      {
+        "site_id": "SITE04_R2646_C386",
+        "target": 399,
+        "cache_key": "a29ec6adbdf14bf16a8baf99ab44e801284e937698cb225f7c7242fc6840a214",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\a29ec6adbdf14bf16a8baf99ab44e801284e937698cb225f7c7242fc6840a214.json"
+      },
+      {
+        "site_id": "SITE04_R1296_C3136",
+        "target": 10,
+        "cache_key": "cbdbcdd1155d1928c706d39b0f38f13ca107b17bf78a9fcdc3d53b84f1d59ba1",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\cbdbcdd1155d1928c706d39b0f38f13ca107b17bf78a9fcdc3d53b84f1d59ba1.json"
+      },
+      {
+        "site_id": "SITE04_R1296_C3136",
+        "target": 399,
+        "cache_key": "410ff0eb8c6aa7865e4559b2ba4e2d4226b8bc9e11537902cdf08fdd74cf46b9",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\410ff0eb8c6aa7865e4559b2ba4e2d4226b8bc9e11537902cdf08fdd74cf46b9.json"
+      },
+      {
+        "site_id": "SITE04_R946_C91",
+        "target": 10,
+        "cache_key": "38837433c211a0cfc4dc38556788914027eb35b66e6636589017dd369c385871",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\38837433c211a0cfc4dc38556788914027eb35b66e6636589017dd369c385871.json"
+      },
+      {
+        "site_id": "SITE04_R946_C91",
+        "target": 399,
+        "cache_key": "eff095a67aaca423ea7d5e05b744893f57287b6e84c92843434f89c512263fe7",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\eff095a67aaca423ea7d5e05b744893f57287b6e84c92843434f89c512263fe7.json"
+      },
+      {
+        "site_id": "SITE04_R1426_C321",
+        "target": 10,
+        "cache_key": "32c1dca4d52292e4f1989925f97f8acbfe42d20b72d3b903ac167025bf81d735",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\32c1dca4d52292e4f1989925f97f8acbfe42d20b72d3b903ac167025bf81d735.json"
+      },
+      {
+        "site_id": "SITE04_R1426_C321",
+        "target": 399,
+        "cache_key": "a724f15715a1e4a7fcf001555edc22beb0e56deeab41ceabda06a962e6e6605a",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\a724f15715a1e4a7fcf001555edc22beb0e56deeab41ceabda06a962e6e6605a.json"
+      },
+      {
+        "site_id": "SITE04_R3161_C611",
+        "target": 10,
+        "cache_key": "648c4cbdc0f7a033ff24961ad174731aa7c67152013cca765fe9bee117157ef0",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\648c4cbdc0f7a033ff24961ad174731aa7c67152013cca765fe9bee117157ef0.json"
+      },
+      {
+        "site_id": "SITE04_R3161_C611",
+        "target": 399,
+        "cache_key": "9debc06e45a16d662a405a7b9e4ced1d1e7eeabe4c8565e909bb59d5931c036a",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\9debc06e45a16d662a405a7b9e4ced1d1e7eeabe4c8565e909bb59d5931c036a.json"
+      },
+      {
+        "site_id": "SITE04_R2596_C951",
+        "target": 10,
+        "cache_key": "fd668ef8063acdc849249a41b28a271cd06b8bf238070b82167536f71e673c30",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\fd668ef8063acdc849249a41b28a271cd06b8bf238070b82167536f71e673c30.json"
+      },
+      {
+        "site_id": "SITE04_R2596_C951",
+        "target": 399,
+        "cache_key": "b1cea1035a76714a9be0e87a7fcc47676bb0cf975f9a2a3467ccd068c6ea6c30",
+        "from_cache": true,
+        "path": "E:\\NASA\\data\\cache\\horizons\\b1cea1035a76714a9be0e87a7fcc47676bb0cf975f9a2a3467ccd068c6ea6c30.json"
+      }
+    ],
+    "errors": [],
+    "observer_convention": "GEODETIC east lon deg, spherical lat deg, (DEM height + observer AGL)/1000 km",
+    "frame_validation": "MOON_ME or MEAN_ME (high precision) interpreted as documented DE421 mean Earth; alias binding is an inference from JPL manual; sphere 1737.4 km and coordinate echo checked"
+  },
+  "status": "evaluated_under_declared_model",
+  "blocked": [],
+  "candidate_count": 8,
+  "evaluated_count": 120,
+  "feasible_count": 19,
+  "best_site_id": "SITE04_R1641_C86",
+  "slope_comparison": {
+    "pixel_count": 10227204,
+    "mae_deg": 0.2530015030086904,
+    "rmse_deg": 0.46547921497183253,
+    "bias_deg": -0.020895939357938365,
+    "p95_absolute_difference_deg": 0.9532951174697496,
+    "interpretation": "Cross-method raster discrepancy; NASA slope estimator not specified in product README; not independent ground truth",
+    "projected_horn_comparison": {
+      "pixel_count": 10227204,
+      "mae_deg": 0.25238546572053994,
+      "rmse_deg": 0.46515561193531224,
+      "bias_deg": -0.02040064393417311,
+      "p95_absolute_difference_deg": 0.9526825468960348,
+      "interpretation": "Cross-method raster discrepancy; NASA slope estimator not specified in product README; not independent ground truth"
+    }
+  },
+  "terrain_ranges": {
+    "slope_deg": [
+      0.005093372671837306,
+      65.50642004878985
+    ],
+    "aspect_deg": [
+      3.9059536685377366e-05,
+      359.9999810221822
+    ],
+    "tri_m": [
+      0.01099785094509202,
+      42.227638810350655
+    ]
+  },
+  "tests": "See docs/PHASE_3_VALIDATION.md; pipeline execution is not a unit-test result",
+  "result_class": "NASA_DERIVED_CONDITIONAL_MODEL",
+  "phase": 3,
+  "candidate_selection": {
+    "method": "deterministic_grid_then_footprint_then_low_TRI_then_spatial_separation",
+    "requested_count": 8,
+    "selected_count": 8,
+    "center_step_m": 25.0,
+    "total_centers_tested": 404496,
+    "valid_centers": 404496,
+    "hard_threshold_passing_centers": 14034,
+    "low_TRI_centers": 3509,
+    "max_slope_deg": 10,
+    "max_tri_m": 8,
+    "footprint_radius_m": 50,
+    "low_tri_quantile": 0.25,
+    "tri_mean_cutoff_m": 0.768853945216922,
+    "min_separation_m": 750,
+    "thresholds_relaxed": false,
+    "scope": "Grid centers tested, not exhaustive search of every possible continuous location",
+    "status": "enough"
+  },
+  "wide_dem": {
+    "url": "https://pgda.gsfc.nasa.gov/data/LOLA_20mpp/LDEM_80S_20MPP_ADJ.TIF",
+    "product_url": "https://pgda.gsfc.nasa.gov/products/90",
+    "document_url": "https://doi.org/10.3847/PSJ/acf3e1",
+    "content_length_bytes": 2696082051,
+    "etag": "W/\"a0b2f283-189327867b8\"",
+    "last_modified": "Fri, 07 Jul 2023 22:28:19 GMT",
+    "width": 30400,
+    "height": 30400,
+    "resolution_m": [
+      20.0,
+      20.0
+    ],
+    "bounds_m": [
+      -304000.0,
+      -304000.0,
+      304000.0,
+      304000.0
+    ],
+    "transform": [
+      20.0,
+      0.0,
+      -304000.0,
+      0.0,
+      -20.0,
+      304000.0
+    ],
+    "crs_wkt": "PROJCRS[\"Moon (2015) - Sphere / Ocentric / South Polar\",BASEGEOGCRS[\"Moon (2015) - Sphere / Ocentric\",DATUM[\"Moon (2015) - Sphere\",ELLIPSOID[\"Moon (2015) - Sphere\",1737400,0,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Reference Meridian\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"IAU\",30100]],CONVERSION[\"unnamed\",METHOD[\"Polar Stereographic (variant B)\",ID[\"EPSG\",9829]],PARAMETER[\"Latitude of standard parallel\",-90,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8832]],PARAMETER[\"Longitude of origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8833]],PARAMETER[\"False easting\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"easting\",north,ORDER[1],LENGTHUNIT[\"metre\",1]],AXIS[\"northing\",north,ORDER[2],LENGTHUNIT[\"metre\",1]],ID[\"IAU\",30135]]",
+    "reference_radius_m": 1737400,
+    "nodata": "nan",
+    "dtype": "float32",
+    "overviews": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "block_shapes": [
+      [
+        512,
+        512
+      ]
+    ],
+    "tags": {
+      "NC_GLOBAL#Conventions": "CF-1.7",
+      "NC_GLOBAL#GMT_version": "6.5.0_2402709_2023.01.09 [64-bit]",
+      "NC_GLOBAL#history": "gmt grdmath ldem_80s_final_adj_20mpp_surf.grd 1000.0 MUL = test2.grd",
+      "NC_GLOBAL#node_offset": "1",
+      "NC_GLOBAL#title": "Produced by grdmath",
+      "x#actual_range": "{-310,310}",
+      "x#axis": "X",
+      "x#long_name": "x",
+      "y#actual_range": "{-310,310}",
+      "y#axis": "Y",
+      "y#long_name": "y",
+      "z#actual_range": "{-7296.787109375,7027.2294921875}",
+      "z#long_name": "z",
+      "z#_FillValue": "nan",
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {
+      "actual_range": "{-7296.787109375,7027.2294921875}",
+      "long_name": "z",
+      "NETCDF_VARNAME": "z",
+      "_FillValue": "nan"
+    },
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "frame": "MOON_ME_DE421 (PGDA product documentation)",
+    "vertical_datum": "radial height in meters above R=1737400 m (LOLA/LRO convention)",
+    "access": "HTTP 206 verified; COG windows only; original full file not downloaded"
+  },
+  "dem_overlap": {
+    "sample_count": 25600,
+    "sample_spacing_m": 100,
+    "median_difference_m": -0.041794776916503906,
+    "mean_difference_m": 0.0027444162841175055,
+    "mae_m": 0.5196054942471665,
+    "p95_absolute_difference_m": 1.4475901007652283,
+    "rmse_m": 0.8178974745794525,
+    "automatic_vertical_correction": false,
+    "notice": "Different resolutions/track adjustments; discrepancy is not independent truth error"
+  },
+  "preserved_output_checksums": {
+    "E:\\NASA\\data\\processed\\demo\\ephemeris.csv": "3fcbb18b97235f7cfe22cc359cfeaac9ffece3740a54d9ba593b375addb80504",
+    "E:\\NASA\\data\\processed\\demo\\horizon.csv": "d04697e835d55b452a2cf09f7716e72f6131debd872a8d07c89ba1c7f887618d",
+    "E:\\NASA\\data\\processed\\demo\\metrics.json": "45fa5fcda9561bd283944b5917d9e9977a9a2f8449cb1dced57e102bf41d6826",
+    "E:\\NASA\\data\\processed\\demo\\ranking.csv": "f31caa99c4c2a551e0b8ccb01c576935843d855069d390f6ad6a0090029a8651",
+    "E:\\NASA\\data\\processed\\demo\\run_manifest.json": "8118f3468f554e67464a3465f8e4e5bfe7d398fcc0df5aa1c0b0188555ceec3f",
+    "E:\\NASA\\data\\processed\\demo\\scenarios.csv": "69e73d13c62a92d58dec9ee155140c4e57e6e1f6b714f2baf65c60e1b042432b",
+    "E:\\NASA\\data\\processed\\demo\\sites.csv": "dc17b96d0c77e4ec13bd56fa9b3b2808b05661492d164b85f35a87737e79601a",
+    "E:\\NASA\\data\\processed\\demo\\visibility.csv": "820b322c7764c5bae7a39742ad2d035dc7611c91a611874bde5ae4f91c4b1c32",
+    "E:\\NASA\\data\\processed\\site04_real\\aspect.tif": "f991cecafdf7edf960a9738db46a026b6afa3c7578d88ab7381b819b016f7bd6",
+    "E:\\NASA\\data\\processed\\site04_real\\blocked_scenarios.csv": "bf0d6301d6cbefdf95b407061abbe3560f7da0c5c803ed397ea0d93ca92706c5",
+    "E:\\NASA\\data\\processed\\site04_real\\ephemeris.csv": "0b42dd328133050eefb74d88c8933fd9b1228b7871190b4e4be5c20e3ea7ad8f",
+    "E:\\NASA\\data\\processed\\site04_real\\ephemeris_summary.json": "7eca6fadb5383763caffc77c29aa1768eff3c250ac87313cd05fcc73e931b16d",
+    "E:\\NASA\\data\\processed\\site04_real\\footprints.csv": "fb6cc7cc17fa62312972f4765f6b22e9f1e876687c4eba59073a6c72cd5c3cab",
+    "E:\\NASA\\data\\processed\\site04_real\\horizon.csv": "2daf33d603fffaaf8a40371c9d991eb1125e8f6b6de9dcbefb91968c29a639b3",
+    "E:\\NASA\\data\\processed\\site04_real\\horizon_local_diagnostics.csv": "8a8f646e6bd720acb531053c2f6d5bfe5fe6d7440426c97ead535908676b0a64",
+    "E:\\NASA\\data\\processed\\site04_real\\lroc_on_dem.tif": "467abff32208e8c2c0e00d6605338ed550c0769963a89b4a61e85ab0be3d874d",
+    "E:\\NASA\\data\\processed\\site04_real\\metrics.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "E:\\NASA\\data\\processed\\site04_real\\ranking.csv": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+    "E:\\NASA\\data\\processed\\site04_real\\raster_metadata.json": "8efa88e09b140aced3ff0e0eab5277f8a76ead4dbc1b6d3be498eafde37f1874",
+    "E:\\NASA\\data\\processed\\site04_real\\run_manifest.json": "4a6694a37ac10d54acd56ddfb4d7c5bec6f31bb4b22877d116957afb19c22e7e",
+    "E:\\NASA\\data\\processed\\site04_real\\scenarios.csv": "52fb7713257bfe655f98b4546bfb0070ab2158626b193239b2cd4c73417ba174",
+    "E:\\NASA\\data\\processed\\site04_real\\sites.csv": "b01261ae767a6a1fe21e8bc45d106395ebb641773d389bc0ceb7ce4a60be5e7d",
+    "E:\\NASA\\data\\processed\\site04_real\\slope.tif": "2e6fdca8aa2f00c3bbe8059d9d3ebcb9190c35864ec2786ba80b647ce76d240f",
+    "E:\\NASA\\data\\processed\\site04_real\\slope_comparison.json": "cff7d183753e3e7be522608e6180a039c7b0e2e40998f21232c8cf39f79e7f93",
+    "E:\\NASA\\data\\processed\\site04_real\\terrain_screening.csv": "d5df7c13d9ee45e26e20ef40f26324975ec92ede28c810a8d621251c0f03dc73",
+    "E:\\NASA\\data\\processed\\site04_real\\tri.tif": "ca733390b30b8890952358668ade14853301bbeb9a094454d0fe9042affbf966",
+    "E:\\NASA\\data\\processed\\site04_real\\visibility.csv": "d79a0d356b1ecea461510eb8ca1f91f3aeb19cdcc693a6441e83ed6cbc95cda3"
+  },
+  "assumptions": [
+    "All lunar terrain radial heights <= 12000 m above R=1737400 m",
+    "Numerical horizon on sampled 5/20/80 m terrain, 0.5 deg rays; not a subpixel obstruction guarantee"
+  ],
+  "terrain_ceiling_source": "Engineering assumption; NASA/LROC reports observed high point 10786 m, not a certified upper bound",
+  "terrain_ceiling_reference": "https://science.nasa.gov/photojournal/highest-point-on-the-moon/",
+  "scenario_count": 120,
+  "blocked_count": 0,
+  "best_landing_time_utc": "2026-11-21T00:00:00Z",
+  "source_phase2_created_at_utc": "2026-11-12T15:55:19.584817Z",
+  "record_finalization_note": "Report metadata finalized after completed calculations; numerical CSV results unchanged"
+}

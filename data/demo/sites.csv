@@ -1,0 +1,3 @@
+site_id,latitude_deg,longitude_deg,height_m,slope_deg,aspect_deg,tri_value,tri_method,dem_source
+DEMO_A,-89,0,0,5,90,2,Riley,DEMO_synthetic_NOT_NASA
+DEMO_B,-88,30,0,15,180,1,Riley,DEMO_synthetic_NOT_NASA

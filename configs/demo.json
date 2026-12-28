@@ -1,0 +1,10 @@
+{
+  "criteria": [
+    {"name": "sun_ratio_pct", "weight": 0.35, "lower": 0, "upper": 100, "benefit": true},
+    {"name": "earth_ratio_pct", "weight": 0.35, "lower": 0, "upper": 100, "benefit": true},
+    {"name": "slope_deg", "weight": 0.2, "lower": 0, "upper": 20, "benefit": false},
+    {"name": "tri_value", "weight": 0.1, "lower": 0, "upper": 10, "benefit": false}
+  ],
+  "constraints": {"min_sun_ratio_pct": 50, "min_earth_ratio_pct": 50, "max_slope_deg": 10,
+                  "max_tri_value": 8, "max_dark_hours": 2, "max_comm_gap_hours": 2}
+}

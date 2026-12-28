@@ -1,0 +1,9 @@
+site_id,azimuth_deg,horizon_elevation_deg,observer_height_m,coverage_status
+DEMO_A,0,0,1,complete
+DEMO_A,90,0,1,complete
+DEMO_A,180,0,1,complete
+DEMO_A,270,0,1,complete
+DEMO_B,0,0,1,complete
+DEMO_B,90,0,1,complete
+DEMO_B,180,0,1,complete
+DEMO_B,270,0,1,complete

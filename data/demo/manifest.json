@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "data_label": "DEMO",
+  "source": "Dữ liệu tổng hợp tự đặt cho kiểm thử tích hợp, KHÔNG lấy từ NASA/JPL",
+  "version": "demo-v1",
+  "retrieved_at_utc": "2026-11-11T00:00:00Z",
+  "body": "Moon",
+  "reference_frame": "DEMO_local_ENU_NOT_SCIENTIFIC",
+  "crs": "DEMO_only; chưa gắn với sản phẩm DEM thật",
+  "vertical_datum": "DEMO_zero; không phải mốc cao độ NASA",
+  "units": {"angle": "deg", "length": "m", "duration": "h", "time": "UTC"},
+  "resolution_m": 5,
+  "coverage": "Chỉ hai điểm tổng hợp DEMO_A và DEMO_B; không đại diện vùng địa hình thật",
+  "time_coverage_utc": ["2026-01-01T00:00:00Z", "2026-01-01T04:00:00Z"],
+  "longitude_convention": "east_positive_-180_180",
+  "latitude_type": "planetocentric",
+  "tri_method": "Riley",
+  "tri_window_cells": 3,
+  "horizon": {"method": "DEMO_profile", "observer_height_m": 1, "search_radius_m": 1000, "azimuth_step_deg": 90},
+  "files": {"sites": "sites.csv", "horizon": "horizon.csv", "ephemeris": "ephemeris.csv"}
+}
